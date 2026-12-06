@@ -1,0 +1,1483 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-11-29",
+  "purpose": "Pinned dependencies for AudioVideoSynchronizer. Setup prepares missing resources on first use and reuses them on later launches.",
+  "rules": {
+    "source_of_truth": "The manifest is the source of truth for versions, URLs, hashes and destinations.",
+    "automatic_installation": "Allowed only for components whose verification_status is 'validé' (legacy validated status); manually selected paths are never modified.",
+    "personal_data": "No personal paths or user data are included.",
+    "language_updates": "Models are described in TRANSLATION_MODELS.json; entries can be added without modifying the installer."
+  },
+  "components": [
+    {
+      "id": "python-anyio",
+      "name": "anyio",
+      "version": "4.9.0",
+      "category": "distribution-python",
+      "architecture": "indépendante (universel/ABI stable)",
+      "url": "https://files.pythonhosted.org/packages/a1/ee/48ca1a7c89ffec8b6a0c5d02b89c305671d5ffd8d3c94acf8b8c408575bb/anyio-4.9.0-py3-none-any.whl",
+      "license": "MIT",
+      "sha256": "9f76d541cad6e36af7beb62e978876f3b41e3e04f2c1fbf0884604c0a9c4d93c",
+      "download_size": 100916,
+      "installed_size": 400171,
+      "destination_relative": "python\\Lib\\site-packages\\",
+      "installation_method": {
+        "type": "pip",
+        "command": "python -m pip install --no-deps anyio==4.9.0",
+        "offline_alternative": "python -m pip install --no-deps \"https://files.pythonhosted.org/packages/a1/ee/48ca1a7c89ffec8b6a0c5d02b89c305671d5ffd8d3c94acf8b8c408575bb/anyio-4.9.0-py3-none-any.whl\"",
+        "file": "anyio-4.9.0-py3-none-any.whl",
+        "source_page": "https://pypi.org/project/anyio/4.9.0/",
+        "python_requirement": ">=3.9",
+        "uploaded_at": "2025-03-17T00:02:52"
+      },
+      "reuse_conditions": "Version installée strictement égale, architecture x64 ou universelle, import et intégrité vérifiés ; sinon réinstallation dans l'environnement cible.",
+      "dependencies": [
+        "idna",
+        "sniffio"
+      ],
+      "requirement": "obligatoire",
+      "verification_status": "validé",
+      "notes": [
+        "dépendance transitive runtime",
+        "Métadonnées locales ; URL/hash/taille de téléchargement à vérifier en ligne.",
+        "URL, taille et SHA-256 relevés dans l'API JSON officielle PyPI le 2026-11-29."
+      ]
+    },
+    {
+      "id": "python-av",
+      "name": "av",
+      "version": "17.0.1",
+      "category": "distribution-python",
+      "architecture": "x64",
+      "url": "https://files.pythonhosted.org/packages/d9/d5/3261bd2c6b7f6c0aa8379fc970d1ecf496330990b992ad28607785074268/av-17.0.1-cp311-abi3-win_amd64.whl",
+      "license": "BSD-3-Clause",
+      "sha256": "9af524e8632a54032e361d6b88895bd3e7c6212ca560de60f5ccc525323c764c",
+      "download_size": 28889649,
+      "installed_size": 70981425,
+      "destination_relative": "python\\Lib\\site-packages\\",
+      "installation_method": {
+        "type": "pip",
+        "command": "python -m pip install --no-deps av==17.0.1",
+        "offline_alternative": "python -m pip install --no-deps \"https://files.pythonhosted.org/packages/d9/d5/3261bd2c6b7f6c0aa8379fc970d1ecf496330990b992ad28607785074268/av-17.0.1-cp311-abi3-win_amd64.whl\"",
+        "file": "av-17.0.1-cp311-abi3-win_amd64.whl",
+        "source_page": "https://pypi.org/project/av/17.0.1/",
+        "python_requirement": ">=3.10",
+        "uploaded_at": "2026-04-18T17:12:07"
+      },
+      "reuse_conditions": "Version installée strictement égale, architecture x64 ou universelle, import et intégrité vérifiés ; sinon réinstallation dans l'environnement cible.",
+      "dependencies": [],
+      "requirement": "obligatoire",
+      "verification_status": "validé",
+      "notes": [
+        "Transitive runtime dependency.",
+        "Métadonnées locales ; URL/hash/taille de téléchargement à vérifier en ligne.",
+        "URL, taille et SHA-256 relevés dans l'API JSON officielle PyPI le 2026-11-29."
+      ]
+    },
+    {
+      "id": "python-certifi",
+      "name": "certifi",
+      "version": "2025.1.31",
+      "category": "distribution-python",
+      "architecture": "indépendante (universel/ABI stable)",
+      "url": "https://files.pythonhosted.org/packages/38/fc/bce832fd4fd99766c04d1ee0eead6b0ec6486fb100ae5e74c1d91292b982/certifi-2025.1.31-py3-none-any.whl",
+      "license": "MPL-2.0",
+      "sha256": "ca78db4565a652026a4db2bcdf68f2fb589ea80d0be70e03929ed730746b84fe",
+      "download_size": 166393,
+      "installed_size": 306575,
+      "destination_relative": "python\\Lib\\site-packages\\",
+      "installation_method": {
+        "type": "pip",
+        "command": "python -m pip install --no-deps certifi==2025.1.31",
+        "offline_alternative": "python -m pip install --no-deps \"https://files.pythonhosted.org/packages/38/fc/bce832fd4fd99766c04d1ee0eead6b0ec6486fb100ae5e74c1d91292b982/certifi-2025.1.31-py3-none-any.whl\"",
+        "file": "certifi-2025.1.31-py3-none-any.whl",
+        "source_page": "https://pypi.org/project/certifi/2025.1.31/",
+        "python_requirement": ">=3.6",
+        "uploaded_at": "2025-01-31T02:16:45"
+      },
+      "reuse_conditions": "Version installée strictement égale, architecture x64 ou universelle, import et intégrité vérifiés ; sinon réinstallation dans l'environnement cible.",
+      "dependencies": [],
+      "requirement": "obligatoire",
+      "verification_status": "validé",
+      "notes": [
+        "dépendance transitive runtime",
+        "Métadonnées locales ; URL/hash/taille de téléchargement à vérifier en ligne.",
+        "URL, taille et SHA-256 relevés dans l'API JSON officielle PyPI le 2026-11-29."
+      ]
+    },
+    {
+      "id": "python-click",
+      "name": "click",
+      "version": "8.4.2",
+      "category": "distribution-python",
+      "architecture": "indépendante (universel/ABI stable)",
+      "url": "https://files.pythonhosted.org/packages/fb/e2/79c688af8b210d232694e31e59da9f6ec747bae31c3f5946e4e9b98860d5/click-8.4.2-py3-none-any.whl",
+      "license": "BSD-3-Clause",
+      "sha256": "e6f9f66136c816745b9d65817da91d61d957fb16e02e4dcd0552553c5a197b76",
+      "download_size": 119243,
+      "installed_size": 429392,
+      "destination_relative": "python\\Lib\\site-packages\\",
+      "installation_method": {
+        "type": "pip",
+        "command": "python -m pip install --no-deps click==8.4.2",
+        "offline_alternative": "python -m pip install --no-deps \"https://files.pythonhosted.org/packages/fb/e2/79c688af8b210d232694e31e59da9f6ec747bae31c3f5946e4e9b98860d5/click-8.4.2-py3-none-any.whl\"",
+        "file": "click-8.4.2-py3-none-any.whl",
+        "source_page": "https://pypi.org/project/click/8.4.2/",
+        "python_requirement": ">=3.10",
+        "uploaded_at": "2026-06-24T17:45:13"
+      },
+      "reuse_conditions": "Version installée strictement égale, architecture x64 ou universelle, import et intégrité vérifiés ; sinon réinstallation dans l'environnement cible.",
+      "dependencies": [],
+      "requirement": "obligatoire",
+      "verification_status": "validé",
+      "notes": [
+        "dépendance transitive runtime",
+        "Métadonnées locales ; URL/hash/taille de téléchargement à vérifier en ligne.",
+        "URL, taille et SHA-256 relevés dans l'API JSON officielle PyPI le 2026-11-29."
+      ]
+    },
+    {
+      "id": "python-colorama",
+      "name": "colorama",
+      "version": "0.4.6",
+      "category": "distribution-python",
+      "architecture": "indépendante (universel/ABI stable)",
+      "url": "https://files.pythonhosted.org/packages/d1/d6/3965ed04c63042e047cb6a3e6ed1a63a35087b6a609aa3a15ed8ac56c221/colorama-0.4.6-py2.py3-none-any.whl",
+      "license": "BSD License",
+      "sha256": "4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6",
+      "download_size": 25335,
+      "installed_size": 93182,
+      "destination_relative": "python\\Lib\\site-packages\\",
+      "installation_method": {
+        "type": "pip",
+        "command": "python -m pip install --no-deps colorama==0.4.6",
+        "offline_alternative": "python -m pip install --no-deps \"https://files.pythonhosted.org/packages/d1/d6/3965ed04c63042e047cb6a3e6ed1a63a35087b6a609aa3a15ed8ac56c221/colorama-0.4.6-py2.py3-none-any.whl\"",
+        "file": "colorama-0.4.6-py2.py3-none-any.whl",
+        "source_page": "https://pypi.org/project/colorama/0.4.6/",
+        "python_requirement": "!=3.0.*,!=3.1.*,!=3.2.*,!=3.3.*,!=3.4.*,!=3.5.*,!=3.6.*,>=2.7",
+        "uploaded_at": "2022-10-25T02:36:20"
+      },
+      "reuse_conditions": "Version installée strictement égale, architecture x64 ou universelle, import et intégrité vérifiés ; sinon réinstallation dans l'environnement cible.",
+      "dependencies": [],
+      "requirement": "conditionnel",
+      "verification_status": "validé",
+      "notes": [
+        "dépendance Windows de click/tqdm",
+        "Métadonnées locales ; URL/hash/taille de téléchargement à vérifier en ligne.",
+        "URL, taille et SHA-256 relevés dans l'API JSON officielle PyPI le 2026-11-29."
+      ]
+    },
+    {
+      "id": "python-ctranslate2",
+      "name": "ctranslate2",
+      "version": "4.7.1",
+      "category": "distribution-python",
+      "architecture": "x64",
+      "url": "https://files.pythonhosted.org/packages/4a/f4/d23dbfb9c62cb642c114a30f05d753ba61d6ffbfd8a3a4012fe85a073bcb/ctranslate2-4.7.1-cp312-cp312-win_amd64.whl",
+      "license": "MIT",
+      "sha256": "d0f734dc3757118094663bdaaf713f5090c55c1927fb330a76bb8b84173940e8",
+      "download_size": 18844949,
+      "installed_size": 63158913,
+      "destination_relative": "python\\Lib\\site-packages\\",
+      "installation_method": {
+        "type": "pip",
+        "command": "python -m pip install --no-deps ctranslate2==4.7.1",
+        "offline_alternative": "python -m pip install --no-deps \"https://files.pythonhosted.org/packages/4a/f4/d23dbfb9c62cb642c114a30f05d753ba61d6ffbfd8a3a4012fe85a073bcb/ctranslate2-4.7.1-cp312-cp312-win_amd64.whl\"",
+        "file": "ctranslate2-4.7.1-cp312-cp312-win_amd64.whl",
+        "source_page": "https://pypi.org/project/ctranslate2/4.7.1/",
+        "python_requirement": ">=3.9",
+        "uploaded_at": "2026-02-04T06:11:45"
+      },
+      "reuse_conditions": "Version installée strictement égale, architecture x64 ou universelle, import et intégrité vérifiés ; sinon réinstallation dans l'environnement cible.",
+      "dependencies": [
+        "setuptools",
+        "numpy",
+        "pyyaml"
+      ],
+      "requirement": "obligatoire",
+      "verification_status": "validé",
+      "notes": [
+        "import applicatif direct",
+        "Métadonnées locales ; URL/hash/taille de téléchargement à vérifier en ligne.",
+        "URL, taille et SHA-256 relevés dans l'API JSON officielle PyPI le 2026-11-29."
+      ]
+    },
+    {
+      "id": "python-faster-whisper",
+      "name": "faster-whisper",
+      "version": "1.2.1",
+      "category": "distribution-python",
+      "architecture": "indépendante (universel/ABI stable)",
+      "url": "https://files.pythonhosted.org/packages/05/99/49ee85903dee060d9f08297b4a342e5e0bcfca2f027a07b4ee0a38ab13f9/faster_whisper-1.2.1-py3-none-any.whl",
+      "license": "MIT",
+      "sha256": "79a66ad50688c0b794dd501dc340a736992a6342f7f95e5811be60b5224a26a7",
+      "download_size": 1118909,
+      "installed_size": 1502008,
+      "destination_relative": "python\\Lib\\site-packages\\",
+      "installation_method": {
+        "type": "pip",
+        "command": "python -m pip install --no-deps faster-whisper==1.2.1",
+        "offline_alternative": "python -m pip install --no-deps \"https://files.pythonhosted.org/packages/05/99/49ee85903dee060d9f08297b4a342e5e0bcfca2f027a07b4ee0a38ab13f9/faster_whisper-1.2.1-py3-none-any.whl\"",
+        "file": "faster_whisper-1.2.1-py3-none-any.whl",
+        "source_page": "https://pypi.org/project/faster-whisper/1.2.1/",
+        "python_requirement": ">=3.9",
+        "uploaded_at": "2025-10-31T11:35:47"
+      },
+      "reuse_conditions": "Version installée strictement égale, architecture x64 ou universelle, import et intégrité vérifiés ; sinon réinstallation dans l'environnement cible.",
+      "dependencies": [
+        "ctranslate2",
+        "huggingface-hub",
+        "tokenizers",
+        "onnxruntime",
+        "av",
+        "tqdm"
+      ],
+      "requirement": "obligatoire",
+      "verification_status": "validé",
+      "notes": [
+        "import applicatif direct",
+        "Métadonnées locales ; URL/hash/taille de téléchargement à vérifier en ligne.",
+        "URL, taille et SHA-256 relevés dans l'API JSON officielle PyPI le 2026-11-29."
+      ]
+    },
+    {
+      "id": "python-filelock",
+      "name": "filelock",
+      "version": "3.18.0",
+      "category": "distribution-python",
+      "architecture": "indépendante (universel/ABI stable)",
+      "url": "https://files.pythonhosted.org/packages/4d/36/2a115987e2d8c300a974597416d9de88f2444426de9571f4b59b2cca3acc/filelock-3.18.0-py3-none-any.whl",
+      "license": "Unlicense",
+      "sha256": "c401f4f8377c4464e6db25fff06205fd89bdd83b65eb0488ed1b160f780e21de",
+      "download_size": 16215,
+      "installed_size": 43805,
+      "destination_relative": "python\\Lib\\site-packages\\",
+      "installation_method": {
+        "type": "pip",
+        "command": "python -m pip install --no-deps filelock==3.18.0",
+        "offline_alternative": "python -m pip install --no-deps \"https://files.pythonhosted.org/packages/4d/36/2a115987e2d8c300a974597416d9de88f2444426de9571f4b59b2cca3acc/filelock-3.18.0-py3-none-any.whl\"",
+        "file": "filelock-3.18.0-py3-none-any.whl",
+        "source_page": "https://pypi.org/project/filelock/3.18.0/",
+        "python_requirement": ">=3.9",
+        "uploaded_at": "2025-03-14T07:11:39"
+      },
+      "reuse_conditions": "Version installée strictement égale, architecture x64 ou universelle, import et intégrité vérifiés ; sinon réinstallation dans l'environnement cible.",
+      "dependencies": [],
+      "requirement": "obligatoire",
+      "verification_status": "validé",
+      "notes": [
+        "dépendance transitive runtime",
+        "Métadonnées locales ; URL/hash/taille de téléchargement à vérifier en ligne.",
+        "URL, taille et SHA-256 relevés dans l'API JSON officielle PyPI le 2026-11-29."
+      ]
+    },
+    {
+      "id": "python-flatbuffers",
+      "name": "flatbuffers",
+      "version": "25.2.10",
+      "category": "distribution-python",
+      "architecture": "indépendante (universel/ABI stable)",
+      "url": "https://files.pythonhosted.org/packages/b8/25/155f9f080d5e4bc0082edfda032ea2bc2b8fab3f4d25d46c1e9dd22a1a89/flatbuffers-25.2.10-py2.py3-none-any.whl",
+      "license": "Apache 2.0",
+      "sha256": "ebba5f4d5ea615af3f7fd70fc310636fbb2bbd1f566ac0a23d98dd412de50051",
+      "download_size": 30953,
+      "installed_size": 103444,
+      "destination_relative": "python\\Lib\\site-packages\\",
+      "installation_method": {
+        "type": "pip",
+        "command": "python -m pip install --no-deps flatbuffers==25.2.10",
+        "offline_alternative": "python -m pip install --no-deps \"https://files.pythonhosted.org/packages/b8/25/155f9f080d5e4bc0082edfda032ea2bc2b8fab3f4d25d46c1e9dd22a1a89/flatbuffers-25.2.10-py2.py3-none-any.whl\"",
+        "file": "flatbuffers-25.2.10-py2.py3-none-any.whl",
+        "source_page": "https://pypi.org/project/flatbuffers/25.2.10/",
+        "python_requirement": null,
+        "uploaded_at": "2025-02-11T04:26:44"
+      },
+      "reuse_conditions": "Version installée strictement égale, architecture x64 ou universelle, import et intégrité vérifiés ; sinon réinstallation dans l'environnement cible.",
+      "dependencies": [],
+      "requirement": "obligatoire",
+      "verification_status": "validé",
+      "notes": [
+        "dépendance transitive runtime",
+        "Métadonnées locales ; URL/hash/taille de téléchargement à vérifier en ligne.",
+        "URL, taille et SHA-256 relevés dans l'API JSON officielle PyPI le 2026-11-29."
+      ]
+    },
+    {
+      "id": "python-fsspec",
+      "name": "fsspec",
+      "version": "2025.3.0",
+      "category": "distribution-python",
+      "architecture": "indépendante (universel/ABI stable)",
+      "url": "https://files.pythonhosted.org/packages/56/53/eb690efa8513166adef3e0669afd31e95ffde69fb3c52ec2ac7223ed6018/fsspec-2025.3.0-py3-none-any.whl",
+      "license": "BSD 3-Clause License\n        \n        Copyright (c) 2018, Martin Durant\n        All rights reserved.\n        \n        Redistribution and use in source and binary forms, with or without\n        modification, are permitted provided that the following conditions are met:\n        \n        * Redistributions of source code must retain the above copyright notice, this\n          list of conditions and the following disclaimer.\n        \n        * Redistributions in binary form must reproduce the above copyright notice,\n          this list of conditions and the following disclaimer in the documentation\n          and/or other materials provided with the distribution.\n        \n        * Neither the name of the copyright holder nor the names of its\n          contributors may be used to endorse or promote products derived from\n          this software without specific prior written permission.\n        \n        THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\"\n        AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\n        IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE\n        DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE\n        FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL\n        DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR\n        SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER\n        CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,\n        OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE\n        OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.",
+      "sha256": "efb87af3efa9103f94ca91a7f8cb7a4df91af9f74fc106c9c7ea0efd7277c1b3",
+      "download_size": 193615,
+      "installed_size": 630840,
+      "destination_relative": "python\\Lib\\site-packages\\",
+      "installation_method": {
+        "type": "pip",
+        "command": "python -m pip install --no-deps fsspec==2025.3.0",
+        "offline_alternative": "python -m pip install --no-deps \"https://files.pythonhosted.org/packages/56/53/eb690efa8513166adef3e0669afd31e95ffde69fb3c52ec2ac7223ed6018/fsspec-2025.3.0-py3-none-any.whl\"",
+        "file": "fsspec-2025.3.0-py3-none-any.whl",
+        "source_page": "https://pypi.org/project/fsspec/2025.3.0/",
+        "python_requirement": ">=3.8",
+        "uploaded_at": "2025-03-07T21:47:54"
+      },
+      "reuse_conditions": "Version installée strictement égale, architecture x64 ou universelle, import et intégrité vérifiés ; sinon réinstallation dans l'environnement cible.",
+      "dependencies": [],
+      "requirement": "obligatoire",
+      "verification_status": "validé",
+      "notes": [
+        "dépendance transitive runtime",
+        "Métadonnées locales ; URL/hash/taille de téléchargement à vérifier en ligne.",
+        "URL, taille et SHA-256 relevés dans l'API JSON officielle PyPI le 2026-11-29."
+      ]
+    },
+    {
+      "id": "python-h11",
+      "name": "h11",
+      "version": "0.16.0",
+      "category": "distribution-python",
+      "architecture": "indépendante (universel/ABI stable)",
+      "url": "https://files.pythonhosted.org/packages/04/4b/29cac41a4d98d144bf5f6d33995617b185d14b22401f75ca86f384e87ff1/h11-0.16.0-py3-none-any.whl",
+      "license": "MIT",
+      "sha256": "63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86",
+      "download_size": 37515,
+      "installed_size": 104525,
+      "destination_relative": "python\\Lib\\site-packages\\",
+      "installation_method": {
+        "type": "pip",
+        "command": "python -m pip install --no-deps h11==0.16.0",
+        "offline_alternative": "python -m pip install --no-deps \"https://files.pythonhosted.org/packages/04/4b/29cac41a4d98d144bf5f6d33995617b185d14b22401f75ca86f384e87ff1/h11-0.16.0-py3-none-any.whl\"",
+        "file": "h11-0.16.0-py3-none-any.whl",
+        "source_page": "https://pypi.org/project/h11/0.16.0/",
+        "python_requirement": ">=3.8",
+        "uploaded_at": "2025-04-24T03:35:24"
+      },
+      "reuse_conditions": "Version installée strictement égale, architecture x64 ou universelle, import et intégrité vérifiés ; sinon réinstallation dans l'environnement cible.",
+      "dependencies": [],
+      "requirement": "obligatoire",
+      "verification_status": "validé",
+      "notes": [
+        "dépendance transitive runtime",
+        "Métadonnées locales ; URL/hash/taille de téléchargement à vérifier en ligne.",
+        "URL, taille et SHA-256 relevés dans l'API JSON officielle PyPI le 2026-11-29."
+      ]
+    },
+    {
+      "id": "python-hf-xet",
+      "name": "hf-xet",
+      "version": "1.5.1",
+      "category": "distribution-python",
+      "architecture": "x64",
+      "url": "https://files.pythonhosted.org/packages/6d/b6/20f99cfe97cc663a711f7b33cc21d4793e51968e9a26125b4afcd77315ba/hf_xet-1.5.1-cp37-abi3-win_amd64.whl",
+      "license": "Apache-2.0",
+      "sha256": "f7b3002f95d1c13e24bcb4537baa8f0eb3838957067c91bb4959bc004a6435f5",
+      "download_size": 4026419,
+      "installed_size": 9750933,
+      "destination_relative": "python\\Lib\\site-packages\\",
+      "installation_method": {
+        "type": "pip",
+        "command": "python -m pip install --no-deps hf-xet==1.5.1",
+        "offline_alternative": "python -m pip install --no-deps \"https://files.pythonhosted.org/packages/6d/b6/20f99cfe97cc663a711f7b33cc21d4793e51968e9a26125b4afcd77315ba/hf_xet-1.5.1-cp37-abi3-win_amd64.whl\"",
+        "file": "hf_xet-1.5.1-cp37-abi3-win_amd64.whl",
+        "source_page": "https://pypi.org/project/hf-xet/1.5.1/",
+        "python_requirement": ">=3.8",
+        "uploaded_at": "2026-06-08T23:02:50"
+      },
+      "reuse_conditions": "Version installée strictement égale, architecture x64 ou universelle, import et intégrité vérifiés ; sinon réinstallation dans l'environnement cible.",
+      "dependencies": [],
+      "requirement": "conditionnel",
+      "verification_status": "validé",
+      "notes": [
+        "accélérateur Xet sur plateforme x64",
+        "Métadonnées locales ; URL/hash/taille de téléchargement à vérifier en ligne.",
+        "URL, taille et SHA-256 relevés dans l'API JSON officielle PyPI le 2026-11-29."
+      ]
+    },
+    {
+      "id": "python-httpcore",
+      "name": "httpcore",
+      "version": "1.0.9",
+      "category": "distribution-python",
+      "architecture": "indépendante (universel/ABI stable)",
+      "url": "https://files.pythonhosted.org/packages/7e/f5/f66802a942d491edb555dd61e3a9961140fd64c90bce1eafd741609d334d/httpcore-1.0.9-py3-none-any.whl",
+      "license": "BSD-3-Clause",
+      "sha256": "2d400746a40668fc9dec9810239072b40b4484b640a8c38fd654a024c7a1bf55",
+      "download_size": 78784,
+      "installed_size": 289835,
+      "destination_relative": "python\\Lib\\site-packages\\",
+      "installation_method": {
+        "type": "pip",
+        "command": "python -m pip install --no-deps httpcore==1.0.9",
+        "offline_alternative": "python -m pip install --no-deps \"https://files.pythonhosted.org/packages/7e/f5/f66802a942d491edb555dd61e3a9961140fd64c90bce1eafd741609d334d/httpcore-1.0.9-py3-none-any.whl\"",
+        "file": "httpcore-1.0.9-py3-none-any.whl",
+        "source_page": "https://pypi.org/project/httpcore/1.0.9/",
+        "python_requirement": ">=3.8",
+        "uploaded_at": "2025-04-24T22:06:20"
+      },
+      "reuse_conditions": "Version installée strictement égale, architecture x64 ou universelle, import et intégrité vérifiés ; sinon réinstallation dans l'environnement cible.",
+      "dependencies": [
+        "certifi",
+        "h11"
+      ],
+      "requirement": "obligatoire",
+      "verification_status": "validé",
+      "notes": [
+        "dépendance transitive runtime",
+        "Métadonnées locales ; URL/hash/taille de téléchargement à vérifier en ligne.",
+        "URL, taille et SHA-256 relevés dans l'API JSON officielle PyPI le 2026-11-29."
+      ]
+    },
+    {
+      "id": "python-httpx",
+      "name": "httpx",
+      "version": "0.28.1",
+      "category": "distribution-python",
+      "architecture": "indépendante (universel/ABI stable)",
+      "url": "https://files.pythonhosted.org/packages/2a/39/e50c7c3a983047577ee07d2a9e53faf5a69493943ec3f6a384bdc792deb2/httpx-0.28.1-py3-none-any.whl",
+      "license": "BSD-3-Clause",
+      "sha256": "d909fcccc110f8c7faf814ca82a9a4d816bc5a6dbfea25d6591d6985b8ba59ad",
+      "download_size": 73517,
+      "installed_size": 296614,
+      "destination_relative": "python\\Lib\\site-packages\\",
+      "installation_method": {
+        "type": "pip",
+        "command": "python -m pip install --no-deps httpx==0.28.1",
+        "offline_alternative": "python -m pip install --no-deps \"https://files.pythonhosted.org/packages/2a/39/e50c7c3a983047577ee07d2a9e53faf5a69493943ec3f6a384bdc792deb2/httpx-0.28.1-py3-none-any.whl\"",
+        "file": "httpx-0.28.1-py3-none-any.whl",
+        "source_page": "https://pypi.org/project/httpx/0.28.1/",
+        "python_requirement": ">=3.8",
+        "uploaded_at": "2024-12-06T15:37:21"
+      },
+      "reuse_conditions": "Version installée strictement égale, architecture x64 ou universelle, import et intégrité vérifiés ; sinon réinstallation dans l'environnement cible.",
+      "dependencies": [
+        "anyio",
+        "certifi",
+        "httpcore",
+        "idna"
+      ],
+      "requirement": "obligatoire",
+      "verification_status": "validé",
+      "notes": [
+        "dépendance transitive runtime",
+        "Métadonnées locales ; URL/hash/taille de téléchargement à vérifier en ligne.",
+        "URL, taille et SHA-256 relevés dans l'API JSON officielle PyPI le 2026-11-29."
+      ]
+    },
+    {
+      "id": "python-huggingface-hub",
+      "name": "huggingface_hub",
+      "version": "1.22.0",
+      "category": "distribution-python",
+      "architecture": "indépendante (universel/ABI stable)",
+      "url": "https://files.pythonhosted.org/packages/64/9c/a1a377265abd8b823a2c661c665028ccb6b9fba1ca9d08e52ff679c20ecd/huggingface_hub-1.22.0-py3-none-any.whl",
+      "license": "Apache-2.0",
+      "sha256": "b09e19309ae09ee0a71892701c4fe70af39ab4e00817321dc62f2289a977249b",
+      "download_size": 765085,
+      "installed_size": 3034010,
+      "destination_relative": "python\\Lib\\site-packages\\",
+      "installation_method": {
+        "type": "pip",
+        "command": "python -m pip install --no-deps huggingface_hub==1.22.0",
+        "offline_alternative": "python -m pip install --no-deps \"https://files.pythonhosted.org/packages/64/9c/a1a377265abd8b823a2c661c665028ccb6b9fba1ca9d08e52ff679c20ecd/huggingface_hub-1.22.0-py3-none-any.whl\"",
+        "file": "huggingface_hub-1.22.0-py3-none-any.whl",
+        "source_page": "https://pypi.org/project/huggingface_hub/1.22.0/",
+        "python_requirement": ">=3.10.0",
+        "uploaded_at": "2026-07-03T09:46:42"
+      },
+      "reuse_conditions": "Version installée strictement égale, architecture x64 ou universelle, import et intégrité vérifiés ; sinon réinstallation dans l'environnement cible.",
+      "dependencies": [
+        "click",
+        "filelock",
+        "fsspec",
+        "httpx",
+        "packaging",
+        "pyyaml",
+        "tqdm",
+        "typing-extensions"
+      ],
+      "requirement": "obligatoire",
+      "verification_status": "validé",
+      "notes": [
+        "Transitive runtime dependency.",
+        "Métadonnées locales ; URL/hash/taille de téléchargement à vérifier en ligne.",
+        "URL, taille et SHA-256 relevés dans l'API JSON officielle PyPI le 2026-11-29."
+      ]
+    },
+    {
+      "id": "python-idna",
+      "name": "idna",
+      "version": "2.10",
+      "category": "distribution-python",
+      "architecture": "indépendante (universel/ABI stable)",
+      "url": "https://files.pythonhosted.org/packages/a2/38/928ddce2273eaa564f6f50de919327bf3a00f091b5baba8dfa9460f3a8a8/idna-2.10-py2.py3-none-any.whl",
+      "license": "BSD-like",
+      "sha256": "b97d804b1e9b523befed77c48dacec60e6dcb0b5391d57af6a65a312a90648c0",
+      "download_size": 58811,
+      "installed_size": 273937,
+      "destination_relative": "python\\Lib\\site-packages\\",
+      "installation_method": {
+        "type": "pip",
+        "command": "python -m pip install --no-deps idna==2.10",
+        "offline_alternative": "python -m pip install --no-deps \"https://files.pythonhosted.org/packages/a2/38/928ddce2273eaa564f6f50de919327bf3a00f091b5baba8dfa9460f3a8a8/idna-2.10-py2.py3-none-any.whl\"",
+        "file": "idna-2.10-py2.py3-none-any.whl",
+        "source_page": "https://pypi.org/project/idna/2.10/",
+        "python_requirement": ">=2.7, !=3.0.*, !=3.1.*, !=3.2.*, !=3.3.*",
+        "uploaded_at": "2020-06-27T23:45:03"
+      },
+      "reuse_conditions": "Version installée strictement égale, architecture x64 ou universelle, import et intégrité vérifiés ; sinon réinstallation dans l'environnement cible.",
+      "dependencies": [],
+      "requirement": "obligatoire",
+      "verification_status": "validé",
+      "notes": [
+        "dépendance transitive runtime",
+        "Métadonnées locales ; URL/hash/taille de téléchargement à vérifier en ligne.",
+        "URL, taille et SHA-256 relevés dans l'API JSON officielle PyPI le 2026-11-29."
+      ]
+    },
+    {
+      "id": "python-numpy",
+      "name": "numpy",
+      "version": "2.4.6",
+      "category": "distribution-python",
+      "architecture": "x64",
+      "url": "https://files.pythonhosted.org/packages/ab/ca/feab00bd44aa5fe1ad2c18f08b4d3bb92e26484b0b1d1443897809ed528c/numpy-2.4.6-cp312-cp312-win_amd64.whl",
+      "license": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+      "sha256": "d8e8286dd7cea7895157318d1b91cdacac64c479f3cbc8dce548331728484751",
+      "download_size": 12321687,
+      "installed_size": 35924017,
+      "destination_relative": "python\\Lib\\site-packages\\",
+      "installation_method": {
+        "type": "pip",
+        "command": "python -m pip install --no-deps numpy==2.4.6",
+        "offline_alternative": "python -m pip install --no-deps \"https://files.pythonhosted.org/packages/ab/ca/feab00bd44aa5fe1ad2c18f08b4d3bb92e26484b0b1d1443897809ed528c/numpy-2.4.6-cp312-cp312-win_amd64.whl\"",
+        "file": "numpy-2.4.6-cp312-cp312-win_amd64.whl",
+        "source_page": "https://pypi.org/project/numpy/2.4.6/",
+        "python_requirement": ">=3.11",
+        "uploaded_at": "2026-05-18T23:34:23"
+      },
+      "reuse_conditions": "Version installée strictement égale, architecture x64 ou universelle, import et intégrité vérifiés ; sinon réinstallation dans l'environnement cible.",
+      "dependencies": [],
+      "requirement": "obligatoire",
+      "verification_status": "validé",
+      "notes": [
+        "import applicatif direct",
+        "Métadonnées locales ; URL/hash/taille de téléchargement à vérifier en ligne.",
+        "URL, taille et SHA-256 relevés dans l'API JSON officielle PyPI le 2026-11-29."
+      ]
+    },
+    {
+      "id": "python-onnxruntime",
+      "name": "onnxruntime",
+      "version": "1.27.0",
+      "category": "distribution-python",
+      "architecture": "x64",
+      "url": "https://files.pythonhosted.org/packages/4f/88/8ec9db1a4d126bb8b758992beb40d1249df171917d75f44a327eb5f20dda/onnxruntime-1.27.0-cp312-cp312-win_amd64.whl",
+      "license": "MIT License",
+      "sha256": "20c321cf187ba496e648acf6b4cf90b4d398b0d17c2a77fdaeba365b908cc1c1",
+      "download_size": 13358769,
+      "installed_size": 39657989,
+      "destination_relative": "python\\Lib\\site-packages\\",
+      "installation_method": {
+        "type": "pip",
+        "command": "python -m pip install --no-deps onnxruntime==1.27.0",
+        "offline_alternative": "python -m pip install --no-deps \"https://files.pythonhosted.org/packages/4f/88/8ec9db1a4d126bb8b758992beb40d1249df171917d75f44a327eb5f20dda/onnxruntime-1.27.0-cp312-cp312-win_amd64.whl\"",
+        "file": "onnxruntime-1.27.0-cp312-cp312-win_amd64.whl",
+        "source_page": "https://pypi.org/project/onnxruntime/1.27.0/",
+        "python_requirement": ">=3.11",
+        "uploaded_at": "2026-06-15T22:43:34"
+      },
+      "reuse_conditions": "Version installée strictement égale, architecture x64 ou universelle, import et intégrité vérifiés ; sinon réinstallation dans l'environnement cible.",
+      "dependencies": [
+        "flatbuffers",
+        "numpy",
+        "packaging",
+        "protobuf"
+      ],
+      "requirement": "obligatoire",
+      "verification_status": "validé",
+      "notes": [
+        "Transitive runtime dependency.",
+        "Métadonnées locales ; URL/hash/taille de téléchargement à vérifier en ligne.",
+        "URL, taille et SHA-256 relevés dans l'API JSON officielle PyPI le 2026-11-29."
+      ]
+    },
+    {
+      "id": "python-packaging",
+      "name": "packaging",
+      "version": "24.2",
+      "category": "distribution-python",
+      "architecture": "indépendante (universel/ABI stable)",
+      "url": "https://files.pythonhosted.org/packages/88/ef/eb23f262cca3c0c4eb7ab1933c3b1f03d021f2c48f54763065b6f0e321be/packaging-24.2-py3-none-any.whl",
+      "license": "Apache Software License",
+      "sha256": "09abb1bccd265c01f4a3aa3f7a7db064b36514d2cba19a2f694fe6150451a759",
+      "download_size": 65451,
+      "installed_size": 236013,
+      "destination_relative": "python\\Lib\\site-packages\\",
+      "installation_method": {
+        "type": "pip",
+        "command": "python -m pip install --no-deps packaging==24.2",
+        "offline_alternative": "python -m pip install --no-deps \"https://files.pythonhosted.org/packages/88/ef/eb23f262cca3c0c4eb7ab1933c3b1f03d021f2c48f54763065b6f0e321be/packaging-24.2-py3-none-any.whl\"",
+        "file": "packaging-24.2-py3-none-any.whl",
+        "source_page": "https://pypi.org/project/packaging/24.2/",
+        "python_requirement": ">=3.8",
+        "uploaded_at": "2024-11-08T09:47:44"
+      },
+      "reuse_conditions": "Version installée strictement égale, architecture x64 ou universelle, import et intégrité vérifiés ; sinon réinstallation dans l'environnement cible.",
+      "dependencies": [],
+      "requirement": "obligatoire",
+      "verification_status": "validé",
+      "notes": [
+        "dépendance transitive runtime",
+        "Métadonnées locales ; URL/hash/taille de téléchargement à vérifier en ligne.",
+        "URL, taille et SHA-256 relevés dans l'API JSON officielle PyPI le 2026-11-29."
+      ]
+    },
+    {
+      "id": "python-protobuf",
+      "name": "protobuf",
+      "version": "6.30.1",
+      "category": "distribution-python",
+      "architecture": "x64",
+      "url": "https://files.pythonhosted.org/packages/96/82/7045f5b3f3e338a8ab5852d22ce9c31e0a40d8b0f150a3735dc494be769a/protobuf-6.30.1-cp310-abi3-win_amd64.whl",
+      "license": "3-Clause BSD License",
+      "sha256": "ed484f9ddd47f0f1bf0648806cccdb4fe2fb6b19820f9b79a5adf5dcfd1b8c5f",
+      "download_size": 431007,
+      "installed_size": 1616283,
+      "destination_relative": "python\\Lib\\site-packages\\",
+      "installation_method": {
+        "type": "pip",
+        "command": "python -m pip install --no-deps protobuf==6.30.1",
+        "offline_alternative": "python -m pip install --no-deps \"https://files.pythonhosted.org/packages/96/82/7045f5b3f3e338a8ab5852d22ce9c31e0a40d8b0f150a3735dc494be769a/protobuf-6.30.1-cp310-abi3-win_amd64.whl\"",
+        "file": "protobuf-6.30.1-cp310-abi3-win_amd64.whl",
+        "source_page": "https://pypi.org/project/protobuf/6.30.1/",
+        "python_requirement": ">=3.9",
+        "uploaded_at": "2025-03-13T22:37:21"
+      },
+      "reuse_conditions": "Version installée strictement égale, architecture x64 ou universelle, import et intégrité vérifiés ; sinon réinstallation dans l'environnement cible.",
+      "dependencies": [],
+      "requirement": "obligatoire",
+      "verification_status": "validé",
+      "notes": [
+        "dépendance transitive runtime",
+        "Métadonnées locales ; URL/hash/taille de téléchargement à vérifier en ligne.",
+        "URL, taille et SHA-256 relevés dans l'API JSON officielle PyPI le 2026-11-29."
+      ]
+    },
+    {
+      "id": "python-pyyaml",
+      "name": "PyYAML",
+      "version": "6.0.2",
+      "category": "distribution-python",
+      "architecture": "x64",
+      "url": "https://files.pythonhosted.org/packages/0c/e8/4f648c598b17c3d06e8753d7d13d57542b30d56e6c2dedf9c331ae56312e/PyYAML-6.0.2-cp312-cp312-win_amd64.whl",
+      "license": "MIT",
+      "sha256": "7e7401d0de89a9a855c839bc697c079a4af81cf878373abd7dc625847d25cbd8",
+      "download_size": 156338,
+      "installed_size": 739091,
+      "destination_relative": "python\\Lib\\site-packages\\",
+      "installation_method": {
+        "type": "pip",
+        "command": "python -m pip install --no-deps PyYAML==6.0.2",
+        "offline_alternative": "python -m pip install --no-deps \"https://files.pythonhosted.org/packages/0c/e8/4f648c598b17c3d06e8753d7d13d57542b30d56e6c2dedf9c331ae56312e/PyYAML-6.0.2-cp312-cp312-win_amd64.whl\"",
+        "file": "PyYAML-6.0.2-cp312-cp312-win_amd64.whl",
+        "source_page": "https://pypi.org/project/PyYAML/6.0.2/",
+        "python_requirement": ">=3.8",
+        "uploaded_at": "2024-08-06T20:32:41"
+      },
+      "reuse_conditions": "Version installée strictement égale, architecture x64 ou universelle, import et intégrité vérifiés ; sinon réinstallation dans l'environnement cible.",
+      "dependencies": [],
+      "requirement": "obligatoire",
+      "verification_status": "validé",
+      "notes": [
+        "dépendance transitive runtime",
+        "Métadonnées locales ; URL/hash/taille de téléchargement à vérifier en ligne.",
+        "URL, taille et SHA-256 relevés dans l'API JSON officielle PyPI le 2026-11-29."
+      ]
+    },
+    {
+      "id": "python-sentencepiece",
+      "name": "sentencepiece",
+      "version": "0.2.0",
+      "category": "distribution-python",
+      "architecture": "x64",
+      "url": "https://files.pythonhosted.org/packages/c6/97/d159c32642306ee2b70732077632895438867b3b6df282354bd550cf2a67/sentencepiece-0.2.0-cp312-cp312-win_amd64.whl",
+      "license": "Apache",
+      "sha256": "7a673a72aab81fef5ebe755c6e0cc60087d1f3a4700835d40537183c1703a45f",
+      "download_size": 991994,
+      "installed_size": 2097725,
+      "destination_relative": "python\\Lib\\site-packages\\",
+      "installation_method": {
+        "type": "pip",
+        "command": "python -m pip install --no-deps sentencepiece==0.2.0",
+        "offline_alternative": "python -m pip install --no-deps \"https://files.pythonhosted.org/packages/c6/97/d159c32642306ee2b70732077632895438867b3b6df282354bd550cf2a67/sentencepiece-0.2.0-cp312-cp312-win_amd64.whl\"",
+        "file": "sentencepiece-0.2.0-cp312-cp312-win_amd64.whl",
+        "source_page": "https://pypi.org/project/sentencepiece/0.2.0/",
+        "python_requirement": null,
+        "uploaded_at": "2024-02-19T17:06:45"
+      },
+      "reuse_conditions": "Version installée strictement égale, architecture x64 ou universelle, import et intégrité vérifiés ; sinon réinstallation dans l'environnement cible.",
+      "dependencies": [],
+      "requirement": "obligatoire",
+      "verification_status": "validé",
+      "notes": [
+        "import applicatif direct",
+        "Métadonnées locales ; URL/hash/taille de téléchargement à vérifier en ligne.",
+        "URL, taille et SHA-256 relevés dans l'API JSON officielle PyPI le 2026-11-29."
+      ]
+    },
+    {
+      "id": "python-setuptools",
+      "name": "setuptools",
+      "version": "76.1.0",
+      "category": "distribution-python",
+      "architecture": "indépendante (universel/ABI stable)",
+      "url": "https://files.pythonhosted.org/packages/62/fb/47dc84839f2743553075c80d08543b3d0f498f42329141b6717504abcdfd/setuptools-76.1.0-py3-none-any.whl",
+      "license": "MIT License",
+      "sha256": "34750dcb17d046929f545dec9b8349fe42bf4ba13ddffee78428aec422dbfb73",
+      "download_size": 1236933,
+      "installed_size": 3498649,
+      "destination_relative": "python\\Lib\\site-packages\\",
+      "installation_method": {
+        "type": "pip",
+        "command": "python -m pip install --no-deps setuptools==76.1.0",
+        "offline_alternative": "python -m pip install --no-deps \"https://files.pythonhosted.org/packages/62/fb/47dc84839f2743553075c80d08543b3d0f498f42329141b6717504abcdfd/setuptools-76.1.0-py3-none-any.whl\"",
+        "file": "setuptools-76.1.0-py3-none-any.whl",
+        "source_page": "https://pypi.org/project/setuptools/76.1.0/",
+        "python_requirement": ">=3.9",
+        "uploaded_at": "2025-03-18T01:41:49"
+      },
+      "reuse_conditions": "Version installée strictement égale, architecture x64 ou universelle, import et intégrité vérifiés ; sinon réinstallation dans l'environnement cible.",
+      "dependencies": [],
+      "requirement": "conditionnel",
+      "verification_status": "validé",
+      "notes": [
+        "requis par la métadonnée ctranslate2, non importé au démarrage",
+        "Métadonnées locales ; URL/hash/taille de téléchargement à vérifier en ligne.",
+        "URL, taille et SHA-256 relevés dans l'API JSON officielle PyPI le 2026-11-29."
+      ]
+    },
+    {
+      "id": "python-sniffio",
+      "name": "sniffio",
+      "version": "1.3.1",
+      "category": "distribution-python",
+      "architecture": "indépendante (universel/ABI stable)",
+      "url": "https://files.pythonhosted.org/packages/e9/44/75a9c9421471a6c4805dbf2356f7c181a29c1879239abab1ea2cc8f38b40/sniffio-1.3.1-py3-none-any.whl",
+      "license": "MIT OR Apache-2.0",
+      "sha256": "2f6da418d1f1e0fddd844478f41680e794e6051915791a034ff65e5f100525a2",
+      "download_size": 10235,
+      "installed_size": 23281,
+      "destination_relative": "python\\Lib\\site-packages\\",
+      "installation_method": {
+        "type": "pip",
+        "command": "python -m pip install --no-deps sniffio==1.3.1",
+        "offline_alternative": "python -m pip install --no-deps \"https://files.pythonhosted.org/packages/e9/44/75a9c9421471a6c4805dbf2356f7c181a29c1879239abab1ea2cc8f38b40/sniffio-1.3.1-py3-none-any.whl\"",
+        "file": "sniffio-1.3.1-py3-none-any.whl",
+        "source_page": "https://pypi.org/project/sniffio/1.3.1/",
+        "python_requirement": ">=3.7",
+        "uploaded_at": "2024-02-25T23:20:01"
+      },
+      "reuse_conditions": "Version installée strictement égale, architecture x64 ou universelle, import et intégrité vérifiés ; sinon réinstallation dans l'environnement cible.",
+      "dependencies": [],
+      "requirement": "obligatoire",
+      "verification_status": "validé",
+      "notes": [
+        "dépendance transitive runtime",
+        "Métadonnées locales ; URL/hash/taille de téléchargement à vérifier en ligne.",
+        "URL, taille et SHA-256 relevés dans l'API JSON officielle PyPI le 2026-11-29."
+      ]
+    },
+    {
+      "id": "python-tokenizers",
+      "name": "tokenizers",
+      "version": "0.22.2",
+      "category": "distribution-python",
+      "architecture": "x64",
+      "url": "https://files.pythonhosted.org/packages/65/71/0670843133a43d43070abeb1949abfdef12a86d490bea9cd9e18e37c5ff7/tokenizers-0.22.2-cp39-abi3-win_amd64.whl",
+      "license": "Apache Software License",
+      "sha256": "c9ea31edff2968b44a88f97d784c2f16dc0729b8b143ed004699ebca91f05c48",
+      "download_size": 2747786,
+      "installed_size": 7710082,
+      "destination_relative": "python\\Lib\\site-packages\\",
+      "installation_method": {
+        "type": "pip",
+        "command": "python -m pip install --no-deps tokenizers==0.22.2",
+        "offline_alternative": "python -m pip install --no-deps \"https://files.pythonhosted.org/packages/65/71/0670843133a43d43070abeb1949abfdef12a86d490bea9cd9e18e37c5ff7/tokenizers-0.22.2-cp39-abi3-win_amd64.whl\"",
+        "file": "tokenizers-0.22.2-cp39-abi3-win_amd64.whl",
+        "source_page": "https://pypi.org/project/tokenizers/0.22.2/",
+        "python_requirement": ">=3.9",
+        "uploaded_at": "2026-01-05T10:45:18"
+      },
+      "reuse_conditions": "Version installée strictement égale, architecture x64 ou universelle, import et intégrité vérifiés ; sinon réinstallation dans l'environnement cible.",
+      "dependencies": [
+        "huggingface-hub"
+      ],
+      "requirement": "obligatoire",
+      "verification_status": "validé",
+      "notes": [
+        "Transitive runtime dependency.",
+        "Métadonnées locales ; URL/hash/taille de téléchargement à vérifier en ligne.",
+        "URL, taille et SHA-256 relevés dans l'API JSON officielle PyPI le 2026-11-29."
+      ]
+    },
+    {
+      "id": "python-tqdm",
+      "name": "tqdm",
+      "version": "4.67.1",
+      "category": "distribution-python",
+      "architecture": "indépendante (universel/ABI stable)",
+      "url": "https://files.pythonhosted.org/packages/d0/30/dc54f88dd4a2b5dc8a0279bdd7270e735851848b762aeb1c1184ed1f6b14/tqdm-4.67.1-py3-none-any.whl",
+      "license": "MPL-2.0 AND MIT",
+      "sha256": "26445eca388f82e72884e0d580d5464cd801a3ea01e63e5601bdff9ba6a48de2",
+      "download_size": 78540,
+      "installed_size": 349386,
+      "destination_relative": "python\\Lib\\site-packages\\",
+      "installation_method": {
+        "type": "pip",
+        "command": "python -m pip install --no-deps tqdm==4.67.1",
+        "offline_alternative": "python -m pip install --no-deps \"https://files.pythonhosted.org/packages/d0/30/dc54f88dd4a2b5dc8a0279bdd7270e735851848b762aeb1c1184ed1f6b14/tqdm-4.67.1-py3-none-any.whl\"",
+        "file": "tqdm-4.67.1-py3-none-any.whl",
+        "source_page": "https://pypi.org/project/tqdm/4.67.1/",
+        "python_requirement": ">=3.7",
+        "uploaded_at": "2024-11-24T20:12:19"
+      },
+      "reuse_conditions": "Version installée strictement égale, architecture x64 ou universelle, import et intégrité vérifiés ; sinon réinstallation dans l'environnement cible.",
+      "dependencies": [],
+      "requirement": "obligatoire",
+      "verification_status": "validé",
+      "notes": [
+        "dépendance transitive runtime",
+        "Métadonnées locales ; URL/hash/taille de téléchargement à vérifier en ligne.",
+        "URL, taille et SHA-256 relevés dans l'API JSON officielle PyPI le 2026-11-29."
+      ]
+    },
+    {
+      "id": "python-typing-extensions",
+      "name": "typing_extensions",
+      "version": "4.15.0",
+      "category": "distribution-python",
+      "architecture": "indépendante (universel/ABI stable)",
+      "url": "https://files.pythonhosted.org/packages/18/67/36e9267722cc04a6b9f15c7f3441c2363321a3ea07da7ae0c0707beb2a9c/typing_extensions-4.15.0-py3-none-any.whl",
+      "license": "PSF-2.0",
+      "sha256": "f0fa19c6845758ab08074a0cfa8b7aecb71c999ca73d62883bc25cc018c4e548",
+      "download_size": 44614,
+      "installed_size": 178290,
+      "destination_relative": "python\\Lib\\site-packages\\",
+      "installation_method": {
+        "type": "pip",
+        "command": "python -m pip install --no-deps typing_extensions==4.15.0",
+        "offline_alternative": "python -m pip install --no-deps \"https://files.pythonhosted.org/packages/18/67/36e9267722cc04a6b9f15c7f3441c2363321a3ea07da7ae0c0707beb2a9c/typing_extensions-4.15.0-py3-none-any.whl\"",
+        "file": "typing_extensions-4.15.0-py3-none-any.whl",
+        "source_page": "https://pypi.org/project/typing_extensions/4.15.0/",
+        "python_requirement": ">=3.9",
+        "uploaded_at": "2025-08-25T13:49:24"
+      },
+      "reuse_conditions": "Version installée strictement égale, architecture x64 ou universelle, import et intégrité vérifiés ; sinon réinstallation dans l'environnement cible.",
+      "dependencies": [],
+      "requirement": "obligatoire",
+      "verification_status": "validé",
+      "notes": [
+        "dépendance transitive runtime",
+        "Métadonnées locales ; URL/hash/taille de téléchargement à vérifier en ligne.",
+        "URL, taille et SHA-256 relevés dans l'API JSON officielle PyPI le 2026-11-29."
+      ]
+    },
+    {
+      "id": "runtime-cpython-3-12-9-x64",
+      "name": "CPython complet",
+      "version": "3.12.9",
+      "category": "runtime-python",
+      "architecture": "x64 (amd64)",
+      "url": "https://www.python.org/ftp/python/3.12.9/python-3.12.9-amd64.exe",
+      "license": "PSF License Version 2",
+      "sha256": null,
+      "download_size": 26923696,
+      "installed_size": null,
+      "destination_relative": "python\\",
+      "installation_method": {
+        "type": "installateur-windows",
+        "arguments": [
+          "/quiet",
+          "InstallAllUsers=0",
+          "TargetDir=<chemin utilisateur>",
+          "Include_pip=1",
+          "Include_tcltk=1",
+          "Include_lib=1",
+          "Include_exe=1",
+          "Include_dev=1",
+          "Include_launcher=1",
+          "InstallLauncherAllUsers=0",
+          "PrependPath=0",
+          "AppendPath=0"
+        ],
+        "published_md5": "1cfb1bbf96007b12b98db895dcd86487",
+        "verification": "Bundle Sigstore ou signature GPG à vérifier au téléchargement ; aucun SHA-256 en clair publié.",
+        "source_page": "https://www.python.org/downloads/release/python-3129/"
+      },
+      "dependencies": [],
+      "requirement": "obligatoire",
+      "verification_status": "validé",
+      "notes": [
+        "Tag v3.12.9, commit fdb81425a9ad683f8c24bf5cbedc9b96baf00cd2.",
+        "Paquet embeddable écarté : absence de Tcl/Tk, pip et C Runtime intégré.",
+        "Aucun SHA-256 en clair : vérification Sigstore/GPG requise."
+      ],
+      "local_files": [
+        {
+          "path": "python/python.exe",
+          "bytes": 105832,
+          "local_sha256": "805fd29612c221ebea570d372ec5ed46093c25a1033f1765de9b2f8103868886"
+        },
+        {
+          "path": "python/pythonw.exe",
+          "bytes": 104304,
+          "local_sha256": "32890fc3efa6d92121da340d64417db068db2dceacfe61f663981adcd596b2e4"
+        },
+        {
+          "path": "python/python312.dll",
+          "bytes": 6920936,
+          "local_sha256": "b6227a506a9963e7c8182785a54e14a193af51f7b277a61dda04492b499f49ad"
+        },
+        {
+          "path": "python/LICENSE.txt",
+          "bytes": 36874,
+          "local_sha256": "e502c6b880ff58d614901495a9009c136539cd0b1e2a2abb8fc00b934c203419"
+        }
+      ],
+      "reuse_conditions": "Interpréteur 3.12.9 x64 sain, complet, avec tkinter, tcl/tk, pip et venv accessibles et vérifiables ; sinon installation locale sans droits administrateur."
+    },
+    {
+      "id": "binaire-ffmpeg",
+      "name": "ffmpeg.exe (GyanD full shared build 6.1.1)",
+      "version": "6.1.1-full_build-shared",
+      "category": "binaire-video",
+      "architecture": "x64",
+      "url": "https://github.com/GyanD/codexffmpeg/releases/download/6.1.1/ffmpeg-6.1.1-full_build-shared.zip",
+      "license": "GPLv3 (code correspondant à fournir avant redistribution)",
+      "sha256": "50032b867c3ce74d682d2e9321e9d2a4b8bed37a09cba41b3980015658ffd498",
+      "download_size": 61137843,
+      "installed_size": 92391424,
+      "destination_relative": "resources\\bin\\ffmpeg.exe",
+      "installation_method": {
+        "type": "archive-github",
+        "archive": "ffmpeg-6.1.1-full_build-shared.zip",
+        "internal_root": "ffmpeg-6.1.1-full_build-shared/bin/",
+        "extracted_files": [
+          "ffmpeg.exe",
+          "ffprobe.exe",
+          "avcodec-60.dll",
+          "avdevice-60.dll",
+          "avfilter-9.dll",
+          "avformat-60.dll",
+          "avutil-58.dll",
+          "postproc-57.dll",
+          "swresample-4.dll",
+          "swscale-7.dll"
+        ],
+        "source_page": "https://github.com/GyanD/codexffmpeg/releases/tag/6.1.1"
+      },
+      "dependencies": [],
+      "requirement": "obligatoire",
+      "verification_status": "validé",
+      "notes": [
+        "Tag GitHub figé 6.1.1, sans URL latest.",
+        "SHA-256 calculé localement et reproductible ; l'API GitHub ne publie pas de digest pour cet asset.",
+        "Archive shared : huit DLL requises, ffprobe.exe et ffmpeg.exe extraits uniquement."
+      ],
+      "local_files": [
+        {
+          "path": "resources/bin/ffmpeg.exe",
+          "bytes": 92391424,
+          "local_sha256": "47495334f74912826bc474d246fe69fb4c01cd0d3c612d24b6a06000fe4c1483"
+        }
+      ],
+      "reuse_conditions": "Build Windows traçable avec version, checksum officiel, licence et sources correspondantes fournies ; sinon décision explicite requise."
+    },
+    {
+      "id": "binaire-ffprobe",
+      "name": "ffprobe.exe (GyanD full shared build 6.1.1)",
+      "version": "6.1.1-full_build-shared",
+      "category": "binaire-video",
+      "architecture": "x64",
+      "url": "https://github.com/GyanD/codexffmpeg/releases/download/6.1.1/ffmpeg-6.1.1-full_build-shared.zip",
+      "license": "GPLv3 (code correspondant à fournir avant redistribution)",
+      "sha256": "50032b867c3ce74d682d2e9321e9d2a4b8bed37a09cba41b3980015658ffd498",
+      "download_size": 61137843,
+      "installed_size": 200192,
+      "destination_relative": "resources\\bin\\ffprobe.exe",
+      "installation_method": {
+        "type": "archive-github",
+        "archive": "ffmpeg-6.1.1-full_build-shared.zip",
+        "internal_root": "ffmpeg-6.1.1-full_build-shared/bin/",
+        "extracted_files": [
+          "ffprobe.exe",
+          "avcodec-60.dll",
+          "avdevice-60.dll",
+          "avfilter-9.dll",
+          "avformat-60.dll",
+          "avutil-58.dll",
+          "postproc-57.dll",
+          "swresample-4.dll",
+          "swscale-7.dll"
+        ],
+        "shared": "binaire-ffmpeg"
+      },
+      "dependencies": [
+        "binaire-ffmpeg"
+      ],
+      "requirement": "obligatoire",
+      "verification_status": "validé",
+      "notes": [
+        "Fourni par la même archive que ffmpeg.exe, avec des DLL cohérentes."
+      ],
+      "local_files": [
+        {
+          "path": "resources/bin/ffprobe.exe",
+          "bytes": 200192,
+          "local_sha256": "c99cdc13b9cb74bcc45bc8c5b4aa426fbc27bb493b428b5bdf6eaec99d651e31"
+        }
+      ],
+      "reuse_conditions": "Build traçable avec checksum officiel, licence, sources correspondantes et DLL associées cohérentes ; sinon décision explicite requise."
+    },
+    {
+      "id": "cuda-cublas-12-4-5",
+      "name": "cuBLAS CUDA 12.4.5.8 (cublas64_12.dll, cublasLt64_12.dll)",
+      "version": "12.4.5.8",
+      "category": "bibliotheque-gpu",
+      "architecture": "x64",
+      "url": "https://files.pythonhosted.org/packages/e2/2a/4f27ca96232e8b5269074a72e03b4e0d43aa68c9b965058b1684d07c6ff8/nvidia_cublas_cu12-12.4.5.8-py3-none-win_amd64.whl",
+      "license": "LicenseRef-NVIDIA-Proprietary (CUDA EULA, Attachment A)",
+      "sha256": "5a796786da89203a0657eda402bcdcec6180254a8ac22d72213abc42069522dc",
+      "download_size": 396895858,
+      "installed_size": 806154240,
+      "destination_relative": "resources\\cuda\\",
+      "installation_method": {
+        "type": "wheel-pypi",
+        "archive": "nvidia_cublas_cu12-12.4.5.8-py3-none-win_amd64.whl",
+        "extracted_files": [
+          "nvidia/cublas/bin/cublas64_12.dll",
+          "nvidia/cublas/bin/cublasLt64_12.dll",
+          "nvidia_cublas_cu12-12.4.5.8.dist-info/License.txt"
+        ],
+        "source_page": "https://pypi.org/project/nvidia-cublas-cu12/12.4.5.8/"
+      },
+      "dependencies": [],
+      "requirement": "conditionnel",
+      "verification_status": "validé",
+      "notes": [
+        "Wheel PyPI public, sans authentification ; SHA-256 publié par l'API PyPI et vérifié localement.",
+        "Seules les deux DLL nécessaires et la licence sont extraites ; le reste du wheel est supprimé.",
+        "Téléchargement uniquement si un GPU NVIDIA compatible est détecté et aucune DLL locale n'est fournie."
+      ],
+      "reuse_conditions": "Distribution autorisée par l'Attachment A de la CUDA EULA si les DLL restent internes à l'application, avec le texte de licence. Aucun Toolkit complet."
+    },
+    {
+      "id": "modele-whisper-large-v3-turbo-ct2",
+      "name": "Whisper large-v3-turbo au format CTranslate2",
+      "version": "large-v3-turbo",
+      "category": "modele-transcription",
+      "architecture": "indépendante (modèle CT2)",
+      "url": "https://huggingface.co/dropbox-dash/faster-whisper-large-v3-turbo",
+      "license": "MIT",
+      "sha256": "e76620f83d5f5b69efd3d87e3dc180c1bd21df9fbebacfd4335e5e1efcc018da",
+      "download_size": 1617884929,
+      "installed_size": 1621665983,
+      "destination_relative": "resources\\whisper\\",
+      "installation_method": {
+        "type": "copie locale puis verification",
+        "command": "snapshot_download(repo_id='dropbox-dash/faster-whisper-large-v3-turbo', revision='0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf', allow_patterns=['config.json','preprocessor_config.json','model.bin','tokenizer.json','vocabulary.*'])",
+        "note": "La commande s'applique uniquement à l'étape de préparation hors ligne ; l'installateur ne télécharge pas ce modèle pendant le traitement."
+      },
+      "reuse_conditions": "Ressource locale prioritaire ; accepter un snapshot existant seulement si model.bin a le même SHA-256 et si les cinq fichiers attendus sont présents.",
+      "dependencies": [
+        "python-faster-whisper",
+        "python-ctranslate2"
+      ],
+      "requirement": "obligatoire",
+      "verification_status": "validé",
+      "revision": "0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf",
+      "notes": [
+        "Le SHA-256 LFS publié pour model.bin est identique au SHA-256 local mesuré dans ressources\\whisper\\model.bin.",
+        "Les tailles locales des cinq fichiers correspondent à celles exposées par le dépôt ; les hashes LFS des fichiers annexes n'ont pas été relevés.",
+        "Le dépôt SYSTRAN/faster-whisper-large-v3-turbo renvoie 401 : non retenu comme source.",
+        "Le miroir deepdml expose le même hash mais n'est pas retenu comme source officielle.",
+        "Conversion documentée : ct2-transformers-converter --model openai/whisper-large-v3-turbo --output_dir faster-whisper-large-v3-turbo --copy_files tokenizer.json preprocessor_config.json --quantization float16."
+      ]
+    },
+    {
+      "id": "vad-silero-v6-onnx",
+      "name": "Silero VAD v6 (asset de faster-whisper)",
+      "version": "v6 (wheel faster-whisper 1.2.1)",
+      "category": "modele-vad",
+      "architecture": "indépendante (ONNX CPU)",
+      "url": "https://files.pythonhosted.org/packages/05/99/49ee85903dee060d9f08297b4a342e5e0bcfca2f027a07b4ee0a38ab13f9/faster_whisper-1.2.1-py3-none-any.whl",
+      "license": "MIT (Silero Team, 2020-présent)",
+      "sha256": "79a66ad50688c0b794dd501dc340a736992a6342f7f95e5811be60b5224a26a7",
+      "download_size": 1118909,
+      "installed_size": null,
+      "destination_relative": "python\\Lib\\site-packages\\faster_whisper\\assets\\silero_vad_v6.onnx",
+      "installation_method": {
+        "type": "fourni avec le wheel",
+        "loader": "faster_whisper.vad.get_assets_path() avec onnxruntime CPUExecutionProvider",
+        "note": "Ne pas télécharger le fichier ONNX séparément : l'épingler via le wheel ou via le SHA Git du blob."
+      },
+      "reuse_conditions": "Accepter uniquement l'asset issu du wheel épinglé ou du blob Git épinglé ; vérifier que la version embarquée est la v6 attendue par l'application.",
+      "dependencies": [
+        "python-faster-whisper",
+        "python-onnxruntime"
+      ],
+      "requirement": "obligatoire",
+      "verification_status": "validé via wheel",
+      "notes": [
+        "Aucun SHA-256 public du fichier ONNX seul n'a été identifié : seule l'empreinte Git du blob est exposée.",
+        "Le commit v6.2 du 2025-11-19 est postérieur au wheel 1.2.1 ; la version cible doit être choisie explicitement.",
+        "Le dépôt officiel Silero contient silero_vad.onnx et non silero_vad_v6.onnx."
+      ]
+    },
+    {
+      "id": "modele-traduction-fr-en",
+      "name": "Modèle OPUS-MT fr→en pour CTranslate2",
+      "version": "c4aed37b318c763fd177aa449b44e3b783cc6c02",
+      "category": "modele-traduction",
+      "architecture": "indépendante (modèle CT2 après conversion)",
+      "url": "https://huggingface.co/Helsinki-NLP/opus-mt-fr-en",
+      "license": "apache-2.0",
+      "sha256": "599b819e3488f0fb888fef09511370ce4c0388b6f0f6beeb49a1f4b19043bebc",
+      "download_size": 300827685,
+      "installed_size": 303767015,
+      "destination_relative": "resources\\ct2_models\\",
+      "installation_method": {
+        "type": "conversion puis installation",
+        "route": "voie_b",
+        "command": "ct2-transformers-converter --model <depot> --output_dir <modele_ct2>"
+      },
+      "reuse_conditions": "Réutiliser uniquement un modèle CT2 déjà validé pour la paire ; vérifier la révision amont et l'empreinte déclarée avant conversion. Aucun modèle pour une paire dans la même langue.",
+      "dependencies": [
+        "python-ctranslate2",
+        "python-sentencepiece"
+      ],
+      "requirement": "conditionnel",
+      "verification_status": "source validée ; modèle local converti non validé",
+      "notes": [
+        "Révision du 2025-11-15.",
+        "Le modèle livré est converti en CT2 : son SHA-256 local ne peut être comparé directement au pytorch_model.bin amont.",
+        "Aucune licence ni carte modèle locale prouvée pour le modèle converti ; la licence apache-2.0 est relevée sur le dépôt amont."
+      ]
+    },
+    {
+      "id": "modele-traduction-de-en",
+      "name": "Modèle OPUS-MT de→en pour CTranslate2",
+      "version": "1a922f3b32a8e809e17a47d4b32142d8105924e5",
+      "category": "modele-traduction",
+      "architecture": "indépendante (modèle CT2 après conversion)",
+      "url": "https://huggingface.co/Helsinki-NLP/opus-mt-de-en",
+      "license": "apache-2.0",
+      "sha256": "e743c3070f61f477cb62fe95ef2c9be2e77f3e488cb6b8030ff8a19e8295c87d",
+      "download_size": 297928209,
+      "installed_size": null,
+      "destination_relative": "resources\\ct2_models\\de_en\\",
+      "installation_method": {
+        "type": "conversion puis installation",
+        "route": "voie_b",
+        "command": "ct2-transformers-converter --model <depot> --output_dir <modele_ct2>"
+      },
+      "reuse_conditions": "Réutiliser uniquement un modèle CT2 déjà validé pour la paire ; vérifier la révision amont et l'empreinte déclarée avant conversion. Aucun modèle pour une paire dans la même langue.",
+      "dependencies": [
+        "python-ctranslate2",
+        "python-sentencepiece"
+      ],
+      "requirement": "conditionnel",
+      "verification_status": "source validée ; conversion à produire",
+      "notes": [
+        "Révision du 2023-08-16."
+      ]
+    },
+    {
+      "id": "modele-traduction-es-en",
+      "name": "Modèle OPUS-MT es→en pour CTranslate2",
+      "version": "c96e2c5399ebfae4fc43d9669556b9afa74bb69d",
+      "category": "modele-traduction",
+      "architecture": "indépendante (modèle CT2 après conversion)",
+      "url": "https://huggingface.co/Helsinki-NLP/opus-mt-es-en",
+      "license": "apache-2.0",
+      "sha256": "586a4e69e0804459ac7c176a5dc76852652100d9af1ee0db796de719899a5deb",
+      "download_size": 312087523,
+      "installed_size": null,
+      "destination_relative": "resources\\ct2_models\\es_en\\",
+      "installation_method": {
+        "type": "conversion puis installation",
+        "route": "voie_b",
+        "command": "ct2-transformers-converter --model <depot> --output_dir <modele_ct2>"
+      },
+      "reuse_conditions": "Réutiliser uniquement un modèle CT2 déjà validé pour la paire ; vérifier la révision amont et l'empreinte déclarée avant conversion. Aucun modèle pour une paire dans la même langue.",
+      "dependencies": [
+        "python-ctranslate2",
+        "python-sentencepiece"
+      ],
+      "requirement": "conditionnel",
+      "verification_status": "source validée ; conversion à produire",
+      "notes": [
+        "Révision du 2023-08-16."
+      ]
+    },
+    {
+      "id": "modele-traduction-it-en",
+      "name": "Modèle OPUS-MT it→en pour CTranslate2",
+      "version": "42556a0848fc726f4d27399f20b19ff6f01afe11",
+      "category": "modele-traduction",
+      "architecture": "indépendante (modèle CT2 après conversion)",
+      "url": "https://huggingface.co/Helsinki-NLP/opus-mt-it-en",
+      "license": "apache-2.0",
+      "sha256": "7b16287e467858b369c477d39498427197500a6b477e3d76c2fbcc54d915d8f3",
+      "download_size": 343642677,
+      "installed_size": null,
+      "destination_relative": "resources\\ct2_models\\it_en\\",
+      "installation_method": {
+        "type": "conversion puis installation",
+        "route": "voie_b",
+        "command": "ct2-transformers-converter --model <depot> --output_dir <modele_ct2>"
+      },
+      "reuse_conditions": "Réutiliser uniquement un modèle CT2 déjà validé pour la paire ; vérifier la révision amont et l'empreinte déclarée avant conversion. Aucun modèle pour une paire dans la même langue.",
+      "dependencies": [
+        "python-ctranslate2",
+        "python-sentencepiece"
+      ],
+      "requirement": "conditionnel",
+      "verification_status": "source validée ; conversion à produire",
+      "notes": [
+        "Révision du 2023-08-16."
+      ]
+    },
+    {
+      "id": "modele-traduction-nl-en",
+      "name": "Modèle OPUS-MT nl→en pour CTranslate2",
+      "version": "48af999f2c59b10c05ca6e008dcedc07677a9b15",
+      "category": "modele-traduction",
+      "architecture": "indépendante (modèle CT2 après conversion)",
+      "url": "https://huggingface.co/Helsinki-NLP/opus-mt-nl-en",
+      "license": "apache-2.0",
+      "sha256": "70243188530be305eaee44a120fc768a1f7f52abad2f7bb4f87b70bd4fe2a6c1",
+      "download_size": 316246425,
+      "installed_size": null,
+      "destination_relative": "resources\\ct2_models\\nl_en\\",
+      "installation_method": {
+        "type": "conversion puis installation",
+        "route": "voie_b",
+        "command": "ct2-transformers-converter --model <depot> --output_dir <modele_ct2>"
+      },
+      "reuse_conditions": "Réutiliser uniquement un modèle CT2 déjà validé pour la paire ; vérifier la révision amont et l'empreinte déclarée avant conversion. Aucun modèle pour une paire dans la même langue.",
+      "dependencies": [
+        "python-ctranslate2",
+        "python-sentencepiece"
+      ],
+      "requirement": "conditionnel",
+      "verification_status": "source validée ; conversion à produire",
+      "notes": [
+        "Révision du 2023-08-16."
+      ]
+    },
+    {
+      "id": "modele-traduction-ru-en",
+      "name": "Modèle OPUS-MT ru→en pour CTranslate2",
+      "version": "fbd6dc73284f95536648512cc21d57f19191961a",
+      "category": "modele-traduction",
+      "architecture": "indépendante (modèle CT2 après conversion)",
+      "url": "https://huggingface.co/Helsinki-NLP/opus-mt-ru-en",
+      "license": "cc-by-4.0",
+      "sha256": "535450eb5613f3cc912f9ca3e54cfef6c14d201b319c24a88faf776a65538b5d",
+      "download_size": 306991893,
+      "installed_size": null,
+      "destination_relative": "resources\\ct2_models\\ru_en\\",
+      "installation_method": {
+        "type": "conversion puis installation",
+        "route": "voie_b",
+        "command": "ct2-transformers-converter --model <depot> --output_dir <modele_ct2>"
+      },
+      "reuse_conditions": "Réutiliser uniquement un modèle CT2 déjà validé pour la paire ; vérifier la révision amont et l'empreinte déclarée avant conversion. Aucun modèle pour une paire dans la même langue.",
+      "dependencies": [
+        "python-ctranslate2",
+        "python-sentencepiece"
+      ],
+      "requirement": "conditionnel",
+      "verification_status": "source validée ; conversion à produire",
+      "notes": [
+        "Révision du 2023-08-16.",
+        "Licence CC BY 4.0 : attribution requise."
+      ]
+    },
+    {
+      "id": "modele-traduction-pl-en",
+      "name": "Modèle OPUS-MT pl→en pour CTranslate2",
+      "version": "7f2bb874fdfb6139f9842b91a9b75c4a6c93401c",
+      "category": "modele-traduction",
+      "architecture": "indépendante (modèle CT2 après conversion)",
+      "url": "https://huggingface.co/Helsinki-NLP/opus-mt-pl-en",
+      "license": "apache-2.0",
+      "sha256": "37b363be48e994dce37575cfe952e1c8394ba2efc8e08933264bcfa2caf0ae9c",
+      "download_size": 308863317,
+      "installed_size": null,
+      "destination_relative": "resources\\ct2_models\\pl_en\\",
+      "installation_method": {
+        "type": "conversion puis installation",
+        "route": "voie_b",
+        "command": "ct2-transformers-converter --model <depot> --output_dir <modele_ct2>"
+      },
+      "reuse_conditions": "Réutiliser uniquement un modèle CT2 déjà validé pour la paire ; vérifier la révision amont et l'empreinte déclarée avant conversion. Aucun modèle pour une paire dans la même langue.",
+      "dependencies": [
+        "python-ctranslate2",
+        "python-sentencepiece"
+      ],
+      "requirement": "conditionnel",
+      "verification_status": "source validée ; conversion à produire",
+      "notes": [
+        "Révision du 2023-08-16."
+      ]
+    },
+    {
+      "id": "modele-traduction-ja-en",
+      "name": "Modèle OPUS-MT ja→en pour CTranslate2",
+      "version": "0770961a39ba6bd66305b149c3f4110bcafca2e6",
+      "category": "modele-traduction",
+      "architecture": "indépendante (modèle CT2 après conversion)",
+      "url": "https://huggingface.co/Helsinki-NLP/opus-mt-ja-en",
+      "license": "apache-2.0",
+      "sha256": "ed649116c143fc2d7aea690246f4b2b7caa814e9e00a8d5bbe047822b18de022",
+      "download_size": 303294189,
+      "installed_size": null,
+      "destination_relative": "resources\\ct2_models\\ja_en\\",
+      "installation_method": {
+        "type": "conversion puis installation",
+        "route": "voie_b",
+        "command": "ct2-transformers-converter --model <depot> --output_dir <modele_ct2>"
+      },
+      "reuse_conditions": "Réutiliser uniquement un modèle CT2 déjà validé pour la paire ; vérifier la révision amont et l'empreinte déclarée avant conversion. Aucun modèle pour une paire dans la même langue.",
+      "dependencies": [
+        "python-ctranslate2",
+        "python-sentencepiece"
+      ],
+      "requirement": "conditionnel",
+      "verification_status": "source validée ; conversion à produire",
+      "notes": [
+        "Révision du 2023-08-16."
+      ]
+    },
+    {
+      "id": "modele-traduction-zh-en",
+      "name": "Modèle OPUS-MT zh→en pour CTranslate2",
+      "version": "cf109095479db38d6df799875e34039d4938aaa6",
+      "category": "modele-traduction",
+      "architecture": "indépendante (modèle CT2 après conversion)",
+      "url": "https://huggingface.co/Helsinki-NLP/opus-mt-zh-en",
+      "license": "cc-by-4.0",
+      "sha256": "9d8ceb91d103ef89400c9d9d62328b4858743cf8924878aee3b8afc594242ce0",
+      "download_size": 312087009,
+      "installed_size": null,
+      "destination_relative": "resources\\ct2_models\\zh_en\\",
+      "installation_method": {
+        "type": "conversion puis installation",
+        "route": "voie_b",
+        "command": "ct2-transformers-converter --model <depot> --output_dir <modele_ct2>"
+      },
+      "reuse_conditions": "Réutiliser uniquement un modèle CT2 déjà validé pour la paire ; vérifier la révision amont et l'empreinte déclarée avant conversion. Aucun modèle pour une paire dans la même langue.",
+      "dependencies": [
+        "python-ctranslate2",
+        "python-sentencepiece"
+      ],
+      "requirement": "conditionnel",
+      "verification_status": "source validée ; conversion à produire",
+      "notes": [
+        "Révision du 2023-08-16.",
+        "Licence CC BY 4.0 : attribution requise."
+      ]
+    },
+    {
+      "id": "modele-traduction-ko-en",
+      "name": "Modèle OPUS-MT ko→en pour CTranslate2",
+      "version": "e42d1f41b66194e6d10512f8a27bebc1f4f5097e",
+      "category": "modele-traduction",
+      "architecture": "indépendante (modèle CT2 après conversion)",
+      "url": "https://huggingface.co/Helsinki-NLP/opus-mt-ko-en",
+      "license": "apache-2.0",
+      "sha256": "4b2209fbd0c58a05e9c4b818b49b6b7e54406cdee93acdccf840752a94fe34f4",
+      "download_size": 312087009,
+      "installed_size": null,
+      "destination_relative": "resources\\ct2_models\\ko_en\\",
+      "installation_method": {
+        "type": "conversion puis installation",
+        "route": "voie_b",
+        "command": "ct2-transformers-converter --model <depot> --output_dir <modele_ct2>"
+      },
+      "reuse_conditions": "Réutiliser uniquement un modèle CT2 déjà validé pour la paire ; vérifier la révision amont et l'empreinte déclarée avant conversion. Aucun modèle pour une paire dans la même langue.",
+      "dependencies": [
+        "python-ctranslate2",
+        "python-sentencepiece"
+      ],
+      "requirement": "conditionnel",
+      "verification_status": "source validée ; conversion à produire",
+      "notes": [
+        "Révision du 2023-08-16."
+      ]
+    },
+    {
+      "id": "modele-traduction-ar-en",
+      "name": "Modèle OPUS-MT ar→en pour CTranslate2",
+      "version": "c5b2a50db78d6be98ae207223f8d4f63bc7a0ff1",
+      "category": "modele-traduction",
+      "architecture": "indépendante (modèle CT2 après conversion)",
+      "url": "https://huggingface.co/Helsinki-NLP/opus-mt-ar-en",
+      "license": "apache-2.0",
+      "sha256": "e937a8dd33fa352c278029f190b1d077deb8c637152ff4039c202b72683935fb",
+      "download_size": 307640325,
+      "installed_size": null,
+      "destination_relative": "resources\\ct2_models\\ar_en\\",
+      "installation_method": {
+        "type": "conversion puis installation",
+        "route": "voie_b",
+        "command": "ct2-transformers-converter --model <depot> --output_dir <modele_ct2>"
+      },
+      "reuse_conditions": "Réutiliser uniquement un modèle CT2 déjà validé pour la paire ; vérifier la révision amont et l'empreinte déclarée avant conversion. Aucun modèle pour une paire dans la même langue.",
+      "dependencies": [
+        "python-ctranslate2",
+        "python-sentencepiece"
+      ],
+      "requirement": "conditionnel",
+      "verification_status": "source validée ; conversion à produire",
+      "notes": [
+        "Révision du 2023-08-16."
+      ]
+    },
+    {
+      "id": "modele-traduction-pt-en",
+      "name": "Modèle OPUS-MT pt→en pour CTranslate2",
+      "version": "opus-2019-12-05.zip",
+      "category": "modele-traduction",
+      "architecture": "indépendante (modèle CT2 après conversion)",
+      "url": "https://object.pouta.csc.fi/OPUS-MT-models/pt-en/opus-2019-12-05.zip",
+      "license": "cc-by-4.0 selon le dépôt OPUS-MT-train",
+      "sha256": null,
+      "download_size": null,
+      "installed_size": null,
+      "destination_relative": "resources\\ct2_models\\pt_en\\",
+      "installation_method": {
+        "type": "conversion puis installation",
+        "route": "voie_a",
+        "command": "ct2-opus-mt-converter --model_dir <archive OPUS-MT extraite> --output_dir <modele_ct2>"
+      },
+      "reuse_conditions": "Réutiliser uniquement un modèle CT2 déjà validé pour la paire ; vérifier la révision amont et l'empreinte déclarée avant conversion. Aucun modèle pour une paire dans la même langue.",
+      "dependencies": [
+        "python-ctranslate2"
+      ],
+      "requirement": "conditionnel",
+      "verification_status": "non validé",
+      "notes": [
+        "Helsinki-NLP/opus-mt-pt-en renvoie 401 et n'apparaît pas dans les résultats officiels.",
+        "Aucun SHA-256 public de l'archive ZIP n'a été trouvé : épingler par URL et nom de fichier, puis vérifier localement à la première acquisition.",
+        "Préprocessing : normalization + tokenization + BPE ; aucun fichier .spm.",
+        "Le listing du répertoire parent renvoie 404 mais le README officiel du dépôt donne l'URL exacte."
+      ]
+    }
+  ],
+  "language_catalog": "TRANSLATION_MODELS.json"
+}

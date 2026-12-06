@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-11-29",
+  "purpose": "Portable Python distributions allowed by the Windows setup script.",
+  "rules": {
+    "automatic_download": "Only entries with verification_status 'validé' (legacy validated status), a size and SHA-256 may be downloaded automatically.",
+    "extractions": "No MSI, Setup.exe, Windows Installer or administrator privileges.",
+    "writes": "Only within the application folder.",
+    "license": "See THIRD_PARTY_NOTICES.md."
+  },
+  "distributions": [
+    {
+      "id": "cpython-3.12.9-install-only",
+      "priority": 1,
+      "name": "python-build-standalone — CPython 3.12.9 install_only x64",
+      "version": "3.12.9",
+      "architecture": "x86_64",
+      "format": "tar.gz",
+      "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20250212/cpython-3.12.9%2B20250212-x86_64-pc-windows-msvc-install_only.tar.gz",
+      "sha256": "0689c8f88dceef4d0c27393fdf595833e8acedf532fcf4e9edc1dc79152e3bb5",
+      "download_size": 41934980,
+      "url_sidecar": "https://github.com/astral-sh/python-build-standalone/releases/download/20250212/cpython-3.12.9%2B20250212-x86_64-pc-windows-msvc-install_only.tar.gz.sha256",
+      "license": "MPL-2.0 et PSF License Agreement",
+      "verification_status": "validé",
+      "extraction_method": "tar.gz",
+      "archive_root_directory": "python",
+      "required_files": [
+        "python.exe",
+        "pythonw.exe",
+        "python312.dll",
+        "python3.dll",
+        "Lib/tkinter/__init__.py",
+        "DLLs/_tkinter.pyd",
+        "tcl/tcl8.6",
+        "Lib/site-packages/pip/__init__.py"
+      ],
+      "performed_checks": [
+        "SHA-256 de l'archive conforme au sidecar officiel",
+        "Tkinter et Tcl/Tk 8.6 importables après extraction",
+        "pythonw.exe -m pip --version fonctionnel",
+        "Aucun MSI ni Setup.exe utilisé"
+      ],
+      "notes": [
+        "Distribution principale retenue pour le mode autonome.",
+        "Le paquet 'embeddable' est écarté : Tkinter et pip n'y sont pas utilisables sans corrections manuelles."
+      ]
+    },
+    {
+      "id": "winpython-3.12.9-dot",
+      "priority": 2,
+      "name": "WinPython 3.12.9 x64 — paquet dot",
+      "version": "3.12.9",
+      "architecture": "x86_64",
+      "format": "zip",
+      "url": "https://github.com/winpython/winpython/releases/download/13.1.202502222final/Winpython64-3.12.9.0dot.zip",
+      "sha256": "2bcb5bda5d6d27ffce3cccadd772599d534edcbcbca7cb59124e015b3919db68",
+      "download_size": 38280444,
+      "url_sidecar": "https://winpython.github.io/md5_sha1.txt",
+      "license": "MIT et PSF License Agreement",
+      "verification_status": "validé",
+      "extraction_method": "zip",
+      "archive_root_directory": "WPy64-31290/python",
+      "required_files": [
+        "python.exe",
+        "pythonw.exe",
+        "python312.dll",
+        "python3.dll",
+        "Lib/tkinter/__init__.py",
+        "DLLs/_tkinter.pyd",
+        "tcl/tcl8.6"
+      ],
+      "performed_checks": [
+        "SHA-256 relevé dans la ligne officielle Winpython64-3.12.9.0dot.zip de md5_sha1.txt",
+        "La valeur 9f2a4685... de la même ligne est le blake2b-256, pas le SHA-256",
+        "Tkinter et Tcl/Tk 8.6 importables après extraction",
+        "pythonw.exe -m pip --version fonctionnel",
+        "Aucun MSI ni Setup.exe utilisé"
+      ],
+      "notes": [
+        "Solution de repli uniquement si la distribution principale est indisponible ou son intégrité échoue."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,848 @@
+{
+  "schema_version": "2.0",
+  "generated_at": "2026-11-30",
+  "purpose": "Public no-account translation models. Non-English dialogue is translated into English for comparison only; output streams retain their original languages.",
+  "rules": {
+    "pivot_language": "en",
+    "same_language": "No translation model is required when the reference and source tracks use the same language; compare directly.",
+    "add_language": "Add an entry in translation_models without changing the installer or application.",
+    "runtime_environment": "CTranslate2 and SentencePiece only; no Torch or Transformers imports.",
+    "conversion_environment": "Temporary, separate from the runtime environment, removed after CT2 model production.",
+    "automatic_installation": "Not allowed for entries whose verification_status is not 'validé' (legacy validated status).",
+    "personal_data": "No personal paths or user data are included.",
+    "comparison_translation": "Translate only non-English tracks into English for dialogue matching. Exported subtitle text and final audio language remain unchanged.",
+    "on_demand_download": "No translation model is downloaded at first launch.",
+    "public_source": "Native OPUS-MT archives without accounts, API keys, tokens or authorization.",
+    "conversion": "The ct2-opus-mt-converter in CTranslate2 4.7.1 runs in a separate temporary environment; Torch and Transformers are not installed in the main environment."
+  },
+  "whisper_models": [
+    {
+      "id": "whisper-large-v3-turbo-ct2",
+      "version": "large-v3-turbo",
+      "architecture": "indépendante (modèle CT2)",
+      "kind": "ct2-preconverti",
+      "official_source": "dropbox-dash/faster-whisper-large-v3-turbo",
+      "faster_whisper_alias": "mobiuslabsgmbh/faster-whisper-large-v3-turbo",
+      "revision": "0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf",
+      "last_modified": "2025-11-05T12:55:33.000Z",
+      "url": "https://huggingface.co/dropbox-dash/faster-whisper-large-v3-turbo",
+      "license": "MIT",
+      "source_model": {
+        "repository": "openai/whisper-large-v3-turbo",
+        "revision": "41f01f3fe87f28c78e2fbf8b568835947dd65ed9",
+        "license": "MIT"
+      },
+      "expected_files": [
+        "config.json",
+        "preprocessor_config.json",
+        "model.bin",
+        "tokenizer.json",
+        "vocabulary.json"
+      ],
+      "faster_whisper_patterns": [
+        "config.json",
+        "preprocessor_config.json",
+        "model.bin",
+        "tokenizer.json",
+        "vocabulary.*"
+      ],
+      "sha256": {
+        "model.bin": "e76620f83d5f5b69efd3d87e3dc180c1bd21df9fbebacfd4335e5e1efcc018da"
+      },
+      "file_sizes_bytes": {
+        "config.json": 2263,
+        "preprocessor_config.json": 340,
+        "model.bin": 1617884929,
+        "tokenizer.json": 2710337,
+        "vocabulary.json": 1068114
+      },
+      "installed_size": 1621665983,
+      "destination_relative": "resources\\whisper\\",
+      "installation_method": {
+        "type": "copie locale puis verification",
+        "command": "snapshot_download(repo_id='dropbox-dash/faster-whisper-large-v3-turbo', revision='0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf', allow_patterns=['config.json','preprocessor_config.json','model.bin','tokenizer.json','vocabulary.*'])",
+        "note": "La commande s'applique uniquement à l'étape de préparation hors ligne ; l'installateur ne télécharge pas ce modèle pendant le traitement."
+      },
+      "reuse_conditions": "Ressource locale prioritaire ; accepter un snapshot existant seulement si model.bin a le même SHA-256 et si les cinq fichiers attendus sont présents.",
+      "dependencies": [
+        "python-faster-whisper",
+        "python-ctranslate2"
+      ],
+      "requirement": "obligatoire",
+      "verification_status": "validé",
+      "notes": [
+        "Le SHA-256 LFS publié pour model.bin est identique au SHA-256 local mesuré dans ressources\\whisper\\model.bin.",
+        "Les tailles locales des cinq fichiers correspondent à celles exposées par le dépôt ; les hashes LFS des fichiers annexes n'ont pas été relevés.",
+        "Le dépôt SYSTRAN/faster-whisper-large-v3-turbo renvoie 401 : non retenu comme source.",
+        "Le miroir deepdml expose le même hash mais n'est pas retenu comme source officielle.",
+        "Conversion documentée : ct2-transformers-converter --model openai/whisper-large-v3-turbo --output_dir faster-whisper-large-v3-turbo --copy_files tokenizer.json preprocessor_config.json --quantization float16."
+      ],
+      "sources": [
+        "https://huggingface.co/api/models/dropbox-dash/faster-whisper-large-v3-turbo?blobs=true",
+        "https://huggingface.co/api/models/openai/whisper-large-v3-turbo?blobs=true",
+        "https://raw.githubusercontent.com/SYSTRAN/faster-whisper/master/faster_whisper/utils.py"
+      ]
+    }
+  ],
+  "vad_model": [
+    {
+      "id": "vad-silero-v6-onnx",
+      "version": "v6 (wheel faster-whisper 1.2.1)",
+      "architecture": "indépendante (ONNX CPU)",
+      "kind": "asset-wheel-python",
+      "official_source": "SYSTRAN/faster-whisper",
+      "url": "https://files.pythonhosted.org/packages/05/99/49ee85903dee060d9f08297b4a342e5e0bcfca2f027a07b4ee0a38ab13f9/faster_whisper-1.2.1-py3-none-any.whl",
+      "license": "MIT (Silero Team, 2020-présent)",
+      "wheel_sha256": "79a66ad50688c0b794dd501dc340a736992a6342f7f95e5811be60b5224a26a7",
+      "file_sha256": null,
+      "sha_git_blob": {
+        "tag_v1_2_1": "9febab9bc0aa5ae2b27e69243d813427212bfb36",
+        "master_after_v6_2": "7a1964d2d33ced9413bcd734c2dcc05470e568e5"
+      },
+      "file_sizes_bytes": {
+        "tag_v1_2_1": 1245151,
+        "master_after_v6_2": 1249744
+      },
+      "download_size": 1118909,
+      "destination_relative": "python\\Lib\\site-packages\\faster_whisper\\assets\\silero_vad_v6.onnx",
+      "installation_method": {
+        "type": "fourni avec le wheel",
+        "loader": "faster_whisper.vad.get_assets_path() avec onnxruntime CPUExecutionProvider",
+        "note": "Ne pas télécharger le fichier ONNX séparément : l'épingler via le wheel ou via le SHA Git du blob."
+      },
+      "reuse_conditions": "Accepter uniquement l'asset issu du wheel épinglé ou du blob Git épinglé ; vérifier que la version embarquée est la v6 attendue par l'application.",
+      "dependencies": [
+        "python-faster-whisper",
+        "python-onnxruntime"
+      ],
+      "requirement": "obligatoire",
+      "verification_status": "validé via wheel",
+      "notes": [
+        "Aucun SHA-256 public du fichier ONNX seul n'a été identifié : seule l'empreinte Git du blob est exposée.",
+        "Le commit v6.2 du 2025-11-19 est postérieur au wheel 1.2.1 ; la version cible doit être choisie explicitement.",
+        "Le dépôt officiel Silero contient silero_vad.onnx et non silero_vad_v6.onnx."
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/SYSTRAN/faster-whisper/master/faster_whisper/vad.py",
+        "https://raw.githubusercontent.com/SYSTRAN/faster-whisper/master/MANIFEST.in",
+        "https://api.github.com/repos/SYSTRAN/faster-whisper/contents/faster_whisper/assets/silero_vad_v6.onnx?ref=v1.2.1",
+        "https://raw.githubusercontent.com/snakers4/silero-vad/master/LICENSE"
+      ]
+    }
+  ],
+  "translation_rules": {
+    "target_language": "en",
+    "required_pivot_language": true,
+    "no_model": "Aucun modèle n'est requis quand la piste est déjà en anglais ou quand les deux pistes ont la même langue.",
+    "route_a": {
+      "name": "Archives OPUS-MT / Marian natives",
+      "command": "ct2-opus-mt-converter --model_dir <archive extraite> --output_dir <modele_ct2> --quantization int8",
+      "environment": "ctranslate2 4.7.1 uniquement ; ni torch ni transformers",
+      "source": "https://opennmt.net/CTranslate2/guides/opus_mt.html",
+      "ct2_version": "4.7.1"
+    },
+    "tokenization_check": "Chaque modèle est contrôlé après conversion : présence des deux .spm, des deux vocabulaires JSON, compatibilité ctranslate2.contains_model(), puis traduction d'une phrase témoin. Le vocabulaire partagé de decoder.yml est attendu.",
+    "preconverted_models": "Aucun dépôt CT2 officiel préconverti retenu : la conversion locale garantit la provenance et la compatibilité avec ctranslate2 4.7.1."
+  },
+  "translation_models": [
+    {
+      "id": "fr-en",
+      "source": "fr",
+      "target": "en",
+      "kind": "hf-transformers-ct2",
+      "repository": "Helsinki-NLP/opus-mt-fr-en",
+      "url": "https://huggingface.co/Helsinki-NLP/opus-mt-fr-en",
+      "revision": "c4aed37b318c763fd177aa449b44e3b783cc6c02",
+      "license": "CC-BY-4.0 (OPUS-MT / Tatoeba)",
+      "main_weights": {
+        "file": "pytorch_model.bin",
+        "bytes": 300827685,
+        "sha256": "599b819e3488f0fb888fef09511370ce4c0388b6f0f6beeb49a1f4b19043bebc"
+      },
+      "safetensors_alternative": {
+        "file": "model.safetensors",
+        "bytes": 300803608,
+        "sha256": "6e3837f34b903802c3d0d670362b997cee6e87584a1108eb3fa89e4625e4424a"
+      },
+      "additional_file_sizes": {
+        "source.spm": 802397,
+        "target.spm": 778395,
+        "vocab.json": 1339166
+      },
+      "conversion": "voie_a",
+      "destination_relative": "resources\\ct2_models\\fr_en\\",
+      "local_installed_size": 79860117,
+      "local_model_bin_sha256": "341035b07843391ebd691dee81ac9dfcba1df10f4aa6110369e5183efe16dc9e",
+      "dependencies": [
+        "python-ctranslate2",
+        "python-sentencepiece"
+      ],
+      "requirement": "conditionnel",
+      "verification_status": "validé",
+      "notes": [
+        "Révision du 2025-11-15.",
+        "Archive Marian native vérifiée : URL publique, taille exacte et ETag S3. Conversion CT2 différée, vérifiée à l'installation par ctranslate2.contains_model().",
+        "Ancien modèle de référence à la racine reconnu en compatibilité, mais l'installation normale utilise fr_en.",
+        "Empreinte CT2 mise à jour après conversion locale validée (ctranslate2 4.7.1, int8)."
+      ],
+      "ct2_artifact": {
+        "state": "validé",
+        "method": "conversion locale validée (ctranslate2 4.7.1, int8)",
+        "expected_files": [
+          "config.json",
+          "model.bin",
+          "shared_vocabulary.json",
+          "source.spm",
+          "target.spm",
+          "tokenizer_config.json",
+          "vocab.json"
+        ],
+        "installed_size": 79860117,
+        "sha256": "341035b07843391ebd691dee81ac9dfcba1df10f4aa6110369e5183efe16dc9e",
+        "destination_relative": "resources\\ct2_models\\fr_en\\"
+      },
+      "archive_url": "https://object.pouta.csc.fi/OPUS-MT-models/fr-en/opus-2020-02-26.zip",
+      "archive_size": 278208212,
+      "etag_s3_md5": "d24c68cc3c6a3fc2e93f738bd8d71c94",
+      "visible": true,
+      "on_demand_download": true
+    },
+    {
+      "id": "de-en",
+      "source": "de",
+      "target": "en",
+      "kind": "hf-transformers-ct2",
+      "repository": "Helsinki-NLP/opus-mt-de-en",
+      "url": "https://huggingface.co/Helsinki-NLP/opus-mt-de-en",
+      "revision": "1a922f3b32a8e809e17a47d4b32142d8105924e5",
+      "license": "CC-BY-4.0 (OPUS-MT / Tatoeba)",
+      "main_weights": {
+        "file": "pytorch_model.bin",
+        "bytes": 297928209,
+        "sha256": "e743c3070f61f477cb62fe95ef2c9be2e77f3e488cb6b8030ff8a19e8295c87d"
+      },
+      "additional_file_sizes": {
+        "source.spm": 796845,
+        "target.spm": 768489,
+        "vocab.json": 1273232
+      },
+      "conversion": "voie_a",
+      "destination_relative": "resources\\ct2_models\\de_en\\",
+      "dependencies": [
+        "python-ctranslate2",
+        "python-sentencepiece"
+      ],
+      "requirement": "conditionnel",
+      "verification_status": "validé",
+      "notes": [
+        "Révision du 2023-08-16.",
+        "Archive Marian native vérifiée : URL publique, taille exacte et ETag S3. Conversion CT2 différée, vérifiée à l'installation par ctranslate2.contains_model()."
+      ],
+      "ct2_artifact": {
+        "state": "source-verifiee-conversion-differee-validee",
+        "method": "ct2-opus-mt-converter",
+        "ct2_version": "4.7.1",
+        "quantization": "int8",
+        "archive_url": "https://object.pouta.csc.fi/OPUS-MT-models/de-en/opus-2020-02-26.zip",
+        "archive_size": 275152328,
+        "etag_s3_md5": "ca7d2459d5e21be5775d750d8d72ced0",
+        "installed_size": 81742851,
+        "sha256": "82e01af45e5357b74cc2e014bc687c1bffdce7ecbeb06158954a668fe761f02b",
+        "local_validation": "conversion CT2 4.7.1 int8 vérifiée le 2026-11-30 : contains_model(), vocabulaire, tokenisation et phrase témoin traduite en anglais",
+        "expected_files": [
+          "config.json",
+          "model.bin",
+          "shared_vocabulary.json",
+          "source.spm",
+          "target.spm"
+        ],
+        "destination_relative": "resources\\ct2_models\\de_en\\"
+      },
+      "archive_url": "https://object.pouta.csc.fi/OPUS-MT-models/de-en/opus-2020-02-26.zip",
+      "archive_size": 275152328,
+      "etag_s3_md5": "ca7d2459d5e21be5775d750d8d72ced0",
+      "visible": true,
+      "on_demand_download": true
+    },
+    {
+      "id": "es-en",
+      "source": "es",
+      "target": "en",
+      "kind": "hf-transformers-ct2",
+      "repository": "Helsinki-NLP/opus-mt-es-en",
+      "url": "https://huggingface.co/Helsinki-NLP/opus-mt-es-en",
+      "revision": "c96e2c5399ebfae4fc43d9669556b9afa74bb69d",
+      "license": "CC-BY-4.0 (OPUS-MT / Tatoeba)",
+      "main_weights": {
+        "file": "pytorch_model.bin",
+        "bytes": 312087523,
+        "sha256": "586a4e69e0804459ac7c176a5dc76852652100d9af1ee0db796de719899a5deb"
+      },
+      "additional_file_sizes": {
+        "source.spm": 825924,
+        "target.spm": 801636,
+        "vocab.json": 1590040
+      },
+      "conversion": "voie_a",
+      "destination_relative": "resources\\ct2_models\\es_en\\",
+      "dependencies": [
+        "python-ctranslate2",
+        "python-sentencepiece"
+      ],
+      "requirement": "conditionnel",
+      "verification_status": "validé",
+      "notes": [
+        "Révision du 2023-08-16.",
+        "Archive Marian native vérifiée : URL publique, taille exacte et ETag S3. Conversion CT2 différée, vérifiée à l'installation par ctranslate2.contains_model().",
+        "L'URL de la fiche HF pointe vers une archive 404 ; l'archive 2021-02-19 est retenue."
+      ],
+      "ct2_artifact": {
+        "state": "source-verifiee-conversion-differee-validee",
+        "method": "ct2-opus-mt-converter",
+        "ct2_version": "4.7.1",
+        "quantization": "int8",
+        "archive_url": "https://object.pouta.csc.fi/Tatoeba-MT-models/spa-eng/opus-2021-02-19.zip",
+        "archive_size": 289211608,
+        "etag_s3_md5": "fa9615f3cb5558acedc2026f7ba6c469",
+        "expected_files": [
+          "config.json",
+          "model.bin",
+          "shared_vocabulary.json",
+          "source.spm",
+          "target.spm"
+        ],
+        "destination_relative": "resources\\ct2_models\\es_en\\",
+        "installed_size": 85682285,
+        "sha256": "ffd1e8c8b6ae59edc0d28d472ca52a412eb81c9665ada494c53d4cb6c765fb74",
+        "local_validation": "conversion CT2 4.7.1 int8 vérifiée le 2026-11-30 : contains_model(), vocabulaire, tokenisation et phrase témoin traduite en anglais"
+      },
+      "archive_url": "https://object.pouta.csc.fi/Tatoeba-MT-models/spa-eng/opus-2021-02-19.zip",
+      "archive_size": 289211608,
+      "etag_s3_md5": "fa9615f3cb5558acedc2026f7ba6c469",
+      "visible": true,
+      "on_demand_download": true
+    },
+    {
+      "id": "it-en",
+      "source": "it",
+      "target": "en",
+      "kind": "hf-transformers-ct2",
+      "repository": "Helsinki-NLP/opus-mt-it-en",
+      "url": "https://huggingface.co/Helsinki-NLP/opus-mt-it-en",
+      "revision": "42556a0848fc726f4d27399f20b19ff6f01afe11",
+      "license": "CC-BY-4.0 (OPUS-MT / Tatoeba)",
+      "main_weights": {
+        "file": "pytorch_model.bin",
+        "bytes": 343642677,
+        "sha256": "7b16287e467858b369c477d39498427197500a6b477e3d76c2fbcc54d915d8f3"
+      },
+      "additional_file_sizes": {
+        "source.spm": 813709,
+        "target.spm": 789549,
+        "vocab.json": 2369833
+      },
+      "conversion": "voie_a",
+      "destination_relative": "resources\\ct2_models\\it_en\\",
+      "dependencies": [
+        "python-ctranslate2",
+        "python-sentencepiece"
+      ],
+      "requirement": "conditionnel",
+      "verification_status": "validé",
+      "notes": [
+        "Révision du 2023-08-16.",
+        "Archive Marian native vérifiée : URL publique, taille exacte et ETag S3. Conversion CT2 différée, vérifiée à l'installation par ctranslate2.contains_model()."
+      ],
+      "ct2_artifact": {
+        "state": "source-verifiee-conversion-differee-validee",
+        "method": "ct2-opus-mt-converter",
+        "ct2_version": "4.7.1",
+        "quantization": "int8",
+        "archive_url": "https://object.pouta.csc.fi/OPUS-MT-models/it-en/opus-2019-12-18.zip",
+        "archive_size": 318099514,
+        "etag_s3_md5": "98e2a18f3b78297953829e571e3719f3",
+        "expected_files": [
+          "config.json",
+          "model.bin",
+          "shared_vocabulary.json",
+          "source.spm",
+          "target.spm"
+        ],
+        "destination_relative": "resources\\ct2_models\\it_en\\",
+        "installed_size": 94372824,
+        "sha256": "692735eacbec2a01765b478ce6d8225122ff10f24aed52bac1c915222c1f8411",
+        "local_validation": "conversion CT2 4.7.1 int8 vérifiée le 2026-11-30 : contains_model(), vocabulaire, tokenisation et phrase témoin traduite en anglais"
+      },
+      "archive_url": "https://object.pouta.csc.fi/OPUS-MT-models/it-en/opus-2019-12-18.zip",
+      "archive_size": 318099514,
+      "etag_s3_md5": "98e2a18f3b78297953829e571e3719f3",
+      "visible": true,
+      "on_demand_download": true
+    },
+    {
+      "id": "nl-en",
+      "source": "nl",
+      "target": "en",
+      "kind": "hf-transformers-ct2",
+      "repository": "Helsinki-NLP/opus-mt-nl-en",
+      "url": "https://huggingface.co/Helsinki-NLP/opus-mt-nl-en",
+      "revision": "48af999f2c59b10c05ca6e008dcedc07677a9b15",
+      "license": "CC-BY-4.0 (OPUS-MT / Tatoeba)",
+      "main_weights": {
+        "file": "pytorch_model.bin",
+        "bytes": 316246425,
+        "sha256": "70243188530be305eaee44a120fc768a1f7f52abad2f7bb4f87b70bd4fe2a6c1"
+      },
+      "additional_file_sizes": {
+        "source.spm": 813866,
+        "target.spm": 789525,
+        "vocab.json": 1660216
+      },
+      "conversion": "voie_a",
+      "destination_relative": "resources\\ct2_models\\nl_en\\",
+      "dependencies": [
+        "python-ctranslate2",
+        "python-sentencepiece"
+      ],
+      "requirement": "conditionnel",
+      "verification_status": "validé",
+      "notes": [
+        "Révision du 2023-08-16.",
+        "Archive Marian native vérifiée : URL publique, taille exacte et ETag S3. Conversion CT2 différée, vérifiée à l'installation par ctranslate2.contains_model()."
+      ],
+      "ct2_artifact": {
+        "state": "source-verifiee-conversion-differee-validee",
+        "method": "ct2-opus-mt-converter",
+        "ct2_version": "4.7.1",
+        "quantization": "int8",
+        "archive_url": "https://object.pouta.csc.fi/OPUS-MT-models/nl-en/opus-2019-12-05.zip",
+        "archive_size": 291933433,
+        "etag_s3_md5": "ea690f71bd181ed723dce3859e0e0352",
+        "expected_files": [
+          "config.json",
+          "model.bin",
+          "shared_vocabulary.json",
+          "source.spm",
+          "target.spm"
+        ],
+        "destination_relative": "resources\\ct2_models\\nl_en\\",
+        "installed_size": 86774224,
+        "sha256": "c0bdf26523f2df48afb45bee720b1890805cab320726270b019fb71f8cee94e7",
+        "local_validation": "conversion CT2 4.7.1 int8 vérifiée le 2026-11-30 : contains_model(), vocabulaire, tokenisation et phrase témoin traduite en anglais"
+      },
+      "archive_url": "https://object.pouta.csc.fi/OPUS-MT-models/nl-en/opus-2019-12-05.zip",
+      "archive_size": 291933433,
+      "etag_s3_md5": "ea690f71bd181ed723dce3859e0e0352",
+      "visible": true,
+      "on_demand_download": true
+    },
+    {
+      "id": "ru-en",
+      "source": "ru",
+      "target": "en",
+      "kind": "hf-transformers-ct2",
+      "repository": "Helsinki-NLP/opus-mt-ru-en",
+      "url": "https://huggingface.co/Helsinki-NLP/opus-mt-ru-en",
+      "revision": "fbd6dc73284f95536648512cc21d57f19191961a",
+      "license": "CC-BY-4.0 (OPUS-MT / Tatoeba)",
+      "main_weights": {
+        "file": "pytorch_model.bin",
+        "bytes": 306991893,
+        "sha256": "535450eb5613f3cc912f9ca3e54cfef6c14d201b319c24a88faf776a65538b5d"
+      },
+      "additional_file_sizes": {
+        "source.spm": 1080169,
+        "target.spm": 802781,
+        "vocab.json": 2601758
+      },
+      "conversion": "voie_a",
+      "destination_relative": "resources\\ct2_models\\ru_en\\",
+      "dependencies": [
+        "python-ctranslate2",
+        "python-sentencepiece"
+      ],
+      "requirement": "conditionnel",
+      "verification_status": "validé",
+      "notes": [
+        "Révision du 2023-08-16.",
+        "Licence CC BY 4.0 : attribution requise.",
+        "Archive Marian native vérifiée : URL publique, taille exacte et ETag S3. Conversion CT2 différée, vérifiée à l'installation par ctranslate2.contains_model()."
+      ],
+      "ct2_artifact": {
+        "state": "source-verifiee-conversion-differee-validee",
+        "method": "ct2-opus-mt-converter",
+        "ct2_version": "4.7.1",
+        "quantization": "int8",
+        "archive_url": "https://object.pouta.csc.fi/OPUS-MT-models/ru-en/opus-2020-02-26.zip",
+        "archive_size": 284239842,
+        "etag_s3_md5": "ada32b5058e1d301d3af2cc99c0a041f",
+        "expected_files": [
+          "config.json",
+          "model.bin",
+          "shared_vocabulary.json",
+          "source.spm",
+          "target.spm"
+        ],
+        "destination_relative": "resources\\ct2_models\\ru_en\\",
+        "installed_size": 85668165,
+        "sha256": "96804810a5bdecd5e118f6b67fb979025c10670cb4bad56f887511c4fb76cd89",
+        "local_validation": "conversion CT2 4.7.1 int8 vérifiée le 2026-11-30 : contains_model(), vocabulaire, tokenisation et phrase témoin traduite en anglais"
+      },
+      "archive_url": "https://object.pouta.csc.fi/OPUS-MT-models/ru-en/opus-2020-02-26.zip",
+      "archive_size": 284239842,
+      "etag_s3_md5": "ada32b5058e1d301d3af2cc99c0a041f",
+      "visible": true,
+      "on_demand_download": true
+    },
+    {
+      "id": "pl-en",
+      "source": "pl",
+      "target": "en",
+      "kind": "hf-transformers-ct2",
+      "repository": "Helsinki-NLP/opus-mt-pl-en",
+      "url": "https://huggingface.co/Helsinki-NLP/opus-mt-pl-en",
+      "revision": "7f2bb874fdfb6139f9842b91a9b75c4a6c93401c",
+      "license": "CC-BY-4.0 (OPUS-MT / Tatoeba)",
+      "main_weights": {
+        "file": "pytorch_model.bin",
+        "bytes": 308863317,
+        "sha256": "37b363be48e994dce37575cfe952e1c8394ba2efc8e08933264bcfa2caf0ae9c"
+      },
+      "additional_file_sizes": {
+        "source.spm": 834921,
+        "target.spm": 785212,
+        "vocab.json": 1515249
+      },
+      "conversion": "voie_a",
+      "destination_relative": "resources\\ct2_models\\pl_en\\",
+      "dependencies": [
+        "python-ctranslate2",
+        "python-sentencepiece"
+      ],
+      "requirement": "conditionnel",
+      "verification_status": "validé",
+      "notes": [
+        "Révision du 2023-08-16.",
+        "Archive Marian native vérifiée : URL publique, taille exacte et ETag S3. Conversion CT2 différée, vérifiée à l'installation par ctranslate2.contains_model()."
+      ],
+      "ct2_artifact": {
+        "state": "source-verifiee-conversion-differee-validee",
+        "method": "ct2-opus-mt-converter",
+        "ct2_version": "4.7.1",
+        "quantization": "int8",
+        "archive_url": "https://object.pouta.csc.fi/OPUS-MT-models/pl-en/opus-2019-12-18.zip",
+        "archive_size": 285564545,
+        "etag_s3_md5": "d0a5e9fc9d937372265ed702f35eddc0",
+        "expected_files": [
+          "config.json",
+          "model.bin",
+          "shared_vocabulary.json",
+          "source.spm",
+          "target.spm"
+        ],
+        "destination_relative": "resources\\ct2_models\\pl_en\\",
+        "installed_size": 84789431,
+        "sha256": "04c3d2bcac8da1ef906c8da4e6d7a49596fd8efd250713e473aa306a5dbf3629",
+        "local_validation": "conversion CT2 4.7.1 int8 vérifiée le 2026-11-30 : contains_model(), vocabulaire, tokenisation et phrase témoin traduite en anglais"
+      },
+      "archive_url": "https://object.pouta.csc.fi/OPUS-MT-models/pl-en/opus-2019-12-18.zip",
+      "archive_size": 285564545,
+      "etag_s3_md5": "d0a5e9fc9d937372265ed702f35eddc0",
+      "visible": true,
+      "on_demand_download": true
+    },
+    {
+      "id": "ja-en",
+      "source": "ja",
+      "target": "en",
+      "kind": "hf-transformers-ct2",
+      "repository": "Helsinki-NLP/opus-mt-ja-en",
+      "url": "https://huggingface.co/Helsinki-NLP/opus-mt-ja-en",
+      "revision": "0770961a39ba6bd66305b149c3f4110bcafca2e6",
+      "license": "CC-BY-4.0 (OPUS-MT / Tatoeba)",
+      "main_weights": {
+        "file": "pytorch_model.bin",
+        "bytes": 303294189,
+        "sha256": "ed649116c143fc2d7aea690246f4b2b7caa814e9e00a8d5bbe047822b18de022"
+      },
+      "additional_file_sizes": {
+        "source.spm": 781853,
+        "target.spm": 801883,
+        "vocab.json": 1501341
+      },
+      "conversion": "voie_a",
+      "destination_relative": "resources\\ct2_models\\ja_en\\",
+      "dependencies": [
+        "python-ctranslate2",
+        "python-sentencepiece"
+      ],
+      "requirement": "conditionnel",
+      "verification_status": "validé",
+      "notes": [
+        "Révision du 2023-08-16.",
+        "Archive Marian native vérifiée : URL publique, taille exacte et ETag S3. Conversion CT2 différée, vérifiée à l'installation par ctranslate2.contains_model()."
+      ],
+      "ct2_artifact": {
+        "state": "source-verifiee-conversion-differee-validee",
+        "method": "ct2-opus-mt-converter",
+        "ct2_version": "4.7.1",
+        "quantization": "int8",
+        "archive_url": "https://object.pouta.csc.fi/OPUS-MT-models/ja-en/opus-2019-12-18.zip",
+        "archive_size": 280569863,
+        "etag_s3_md5": "1195f044afc018a6982293eccab93901",
+        "expected_files": [
+          "config.json",
+          "model.bin",
+          "shared_vocabulary.json",
+          "source.spm",
+          "target.spm"
+        ],
+        "destination_relative": "resources\\ct2_models\\ja_en\\",
+        "installed_size": 83338702,
+        "sha256": "e96d00966af7ae59150ac8b84b83d68331860f4d02bdc290bac37ac3bb278c6b",
+        "local_validation": "conversion CT2 4.7.1 int8 vérifiée le 2026-11-30 : contains_model(), vocabulaire, tokenisation et phrase témoin traduite en anglais"
+      },
+      "archive_url": "https://object.pouta.csc.fi/OPUS-MT-models/ja-en/opus-2019-12-18.zip",
+      "archive_size": 280569863,
+      "etag_s3_md5": "1195f044afc018a6982293eccab93901",
+      "visible": true,
+      "on_demand_download": true
+    },
+    {
+      "id": "zh-en",
+      "source": "zh",
+      "target": "en",
+      "kind": "hf-transformers-ct2",
+      "repository": "Helsinki-NLP/opus-mt-zh-en",
+      "url": "https://huggingface.co/Helsinki-NLP/opus-mt-zh-en",
+      "revision": "cf109095479db38d6df799875e34039d4938aaa6",
+      "license": "CC-BY-4.0 (OPUS-MT / Tatoeba)",
+      "main_weights": {
+        "file": "pytorch_model.bin",
+        "bytes": 312087009,
+        "sha256": "9d8ceb91d103ef89400c9d9d62328b4858743cf8924878aee3b8afc594242ce0"
+      },
+      "additional_file_sizes": {
+        "source.spm": 804677,
+        "target.spm": 806530,
+        "vocab.json": 1617902
+      },
+      "conversion": "voie_a",
+      "destination_relative": "resources\\ct2_models\\zh_en\\",
+      "dependencies": [
+        "python-ctranslate2",
+        "python-sentencepiece"
+      ],
+      "requirement": "conditionnel",
+      "verification_status": "validé",
+      "notes": [
+        "Révision du 2023-08-16.",
+        "Licence CC BY 4.0 : attribution requise.",
+        "Archive Marian native vérifiée : URL publique, taille exacte et ETag S3. Conversion CT2 différée, vérifiée à l'installation par ctranslate2.contains_model()."
+      ],
+      "ct2_artifact": {
+        "state": "source-verifiee-conversion-differee-validee",
+        "method": "ct2-opus-mt-converter",
+        "ct2_version": "4.7.1",
+        "quantization": "int8",
+        "archive_url": "https://object.pouta.csc.fi/Tatoeba-MT-models/zho-eng/opus-2020-07-17.zip",
+        "archive_size": 288654138,
+        "etag_s3_md5": "8bcfef8e185db5605816ca3885d43720",
+        "expected_files": [
+          "config.json",
+          "model.bin",
+          "shared_vocabulary.json",
+          "source.spm",
+          "target.spm"
+        ],
+        "destination_relative": "resources\\ct2_models\\zh_en\\",
+        "installed_size": 85693794,
+        "sha256": "c66ca93eaa07e094903e1ea8278282ba17a9e2f1eb7de454b7b7ce5ff112664b",
+        "local_validation": "conversion CT2 4.7.1 int8 vérifiée le 2026-11-30 : contains_model(), vocabulaire, tokenisation et phrase témoin traduite en anglais"
+      },
+      "archive_url": "https://object.pouta.csc.fi/Tatoeba-MT-models/zho-eng/opus-2020-07-17.zip",
+      "archive_size": 288654138,
+      "etag_s3_md5": "8bcfef8e185db5605816ca3885d43720",
+      "visible": true,
+      "on_demand_download": true
+    },
+    {
+      "id": "ko-en",
+      "source": "ko",
+      "target": "en",
+      "kind": "hf-transformers-ct2",
+      "repository": "Helsinki-NLP/opus-mt-ko-en",
+      "url": "https://huggingface.co/Helsinki-NLP/opus-mt-ko-en",
+      "revision": "e42d1f41b66194e6d10512f8a27bebc1f4f5097e",
+      "license": "CC-BY-4.0 (OPUS-MT / Tatoeba)",
+      "main_weights": {
+        "file": "pytorch_model.bin",
+        "bytes": 312087009,
+        "sha256": "4b2209fbd0c58a05e9c4b818b49b6b7e54406cdee93acdccf840752a94fe34f4"
+      },
+      "additional_file_sizes": {
+        "source.spm": 841805,
+        "target.spm": 813126,
+        "vocab.json": 1719866
+      },
+      "conversion": "voie_a",
+      "destination_relative": "resources\\ct2_models\\ko_en\\",
+      "dependencies": [
+        "python-ctranslate2",
+        "python-sentencepiece"
+      ],
+      "requirement": "conditionnel",
+      "verification_status": "validé",
+      "notes": [
+        "Révision du 2023-08-16.",
+        "Archive Marian native vérifiée : URL publique, taille exacte et ETag S3. Conversion CT2 différée, vérifiée à l'installation par ctranslate2.contains_model()."
+      ],
+      "ct2_artifact": {
+        "state": "source-verifiee-conversion-differee-validee",
+        "method": "ct2-opus-mt-converter",
+        "ct2_version": "4.7.1",
+        "quantization": "int8",
+        "archive_url": "https://object.pouta.csc.fi/Tatoeba-MT-models/kor-eng/opus-2020-06-17.zip",
+        "archive_size": 288691276,
+        "etag_s3_md5": "2809c762e5b0e7ef25f0e16500c4e2f0",
+        "expected_files": [
+          "config.json",
+          "model.bin",
+          "shared_vocabulary.json",
+          "source.spm",
+          "target.spm"
+        ],
+        "destination_relative": "resources\\ct2_models\\ko_en\\",
+        "installed_size": 85839482,
+        "sha256": "b7b2f4f5cf67473fad4aa1758b6bca843150a4874fe97c73faaf5fa3437ecadd",
+        "local_validation": "conversion CT2 4.7.1 int8 vérifiée le 2026-11-30 : contains_model(), vocabulaire, tokenisation et phrase témoin traduite en anglais"
+      },
+      "archive_url": "https://object.pouta.csc.fi/Tatoeba-MT-models/kor-eng/opus-2020-06-17.zip",
+      "archive_size": 288691276,
+      "etag_s3_md5": "2809c762e5b0e7ef25f0e16500c4e2f0",
+      "visible": true,
+      "on_demand_download": true
+    },
+    {
+      "id": "ar-en",
+      "source": "ar",
+      "target": "en",
+      "kind": "hf-transformers-ct2",
+      "repository": "Helsinki-NLP/opus-mt-ar-en",
+      "url": "https://huggingface.co/Helsinki-NLP/opus-mt-ar-en",
+      "revision": "c5b2a50db78d6be98ae207223f8d4f63bc7a0ff1",
+      "license": "CC-BY-4.0 (OPUS-MT / Tatoeba)",
+      "main_weights": {
+        "file": "pytorch_model.bin",
+        "bytes": 307640325,
+        "sha256": "e937a8dd33fa352c278029f190b1d077deb8c637152ff4039c202b72683935fb"
+      },
+      "additional_file_sizes": {
+        "source.spm": 917407,
+        "target.spm": 801886,
+        "vocab.json": 2131576
+      },
+      "conversion": "voie_a",
+      "destination_relative": "resources\\ct2_models\\ar_en\\",
+      "dependencies": [
+        "python-ctranslate2",
+        "python-sentencepiece"
+      ],
+      "requirement": "conditionnel",
+      "verification_status": "validé",
+      "notes": [
+        "Révision du 2023-08-16.",
+        "Archive Marian native vérifiée : URL publique, taille exacte et ETag S3. Conversion CT2 différée, vérifiée à l'installation par ctranslate2.contains_model()."
+      ],
+      "ct2_artifact": {
+        "state": "source-verifiee-conversion-differee-validee",
+        "method": "ct2-opus-mt-converter",
+        "ct2_version": "4.7.1",
+        "quantization": "int8",
+        "archive_url": "https://object.pouta.csc.fi/OPUS-MT-models/ar-en/opus-2019-12-18.zip",
+        "archive_size": 284642599,
+        "etag_s3_md5": "9ac8024d4481cd8f8a024d25980a324e",
+        "expected_files": [
+          "config.json",
+          "model.bin",
+          "shared_vocabulary.json",
+          "source.spm",
+          "target.spm"
+        ],
+        "destination_relative": "resources\\ct2_models\\ar_en\\",
+        "installed_size": 85197382,
+        "sha256": "49dfeb382ec074451936b9ec4e7b671402ae6927c3f1a62ca95a492b7f021235",
+        "local_validation": "conversion CT2 4.7.1 int8 vérifiée le 2026-11-30 : contains_model(), vocabulaire, tokenisation et phrase témoin traduite en anglais"
+      },
+      "archive_url": "https://object.pouta.csc.fi/OPUS-MT-models/ar-en/opus-2019-12-18.zip",
+      "archive_size": 284642599,
+      "etag_s3_md5": "9ac8024d4481cd8f8a024d25980a324e",
+      "visible": true,
+      "on_demand_download": true
+    },
+    {
+      "id": "pt-en",
+      "source": "pt",
+      "target": "en",
+      "kind": "opus-mt-archive-ct2",
+      "repository": "Helsinki-NLP/OPUS-MT-train",
+      "url": "https://object.pouta.csc.fi/OPUS-MT-models/pt-en/opus-2019-12-05.zip",
+      "revision": null,
+      "license": "CC-BY-4.0 (OPUS-MT / Tatoeba)",
+      "archive": "opus-2019-12-05.zip",
+      "archive_sha256": null,
+      "tatoeba_score": "46.9 BLEU",
+      "conversion": "voie_a",
+      "destination_relative": "resources\\ct2_models\\pt_en\\",
+      "dependencies": [
+        "python-ctranslate2"
+      ],
+      "requirement": "conditionnel",
+      "verification_status": "validé",
+      "notes": [
+        "Helsinki-NLP/opus-mt-pt-en renvoie 401 et n'apparaît pas dans les résultats officiels.",
+        "Aucun SHA-256 public de l'archive ZIP n'a été trouvé : épingler par URL et nom de fichier, puis vérifier localement à la première acquisition.",
+        "Préprocessing : normalization + tokenization + BPE ; aucun fichier .spm.",
+        "Le listing du répertoire parent renvoie 404 mais le README officiel du dépôt donne l'URL exacte.",
+        "Archive Marian native vérifiée : URL publique, taille exacte et ETag S3. Conversion CT2 différée, vérifiée à l'installation par ctranslate2.contains_model().",
+        "Aucun dépôt Hugging Face officiel : seule la voie archive Marian est retenue."
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/Helsinki-NLP/OPUS-MT-train/master/models/pt-en/README.md",
+        "https://opennmt.net/CTranslate2/guides/opus_mt.html"
+      ],
+      "ct2_artifact": {
+        "state": "source-verifiee-conversion-differee-validee",
+        "method": "ct2-opus-mt-converter",
+        "ct2_version": "4.7.1",
+        "quantization": "int8",
+        "archive_url": "https://object.pouta.csc.fi/OPUS-MT-models/pt-en/opus-2019-12-05.zip",
+        "archive_size": 281248910,
+        "etag_s3_md5": "2b4ec3c2557db116be2ee08cc82f28c2",
+        "expected_files": [
+          "config.json",
+          "model.bin",
+          "shared_vocabulary.json",
+          "source.bpe",
+          "source.spm",
+          "target.bpe",
+          "target.spm"
+        ],
+        "destination_relative": "resources\\ct2_models\\pt_en\\",
+        "installed_size": 86368227,
+        "sha256": "4bd40207d8e05efdd04f5c140290e0e2315b4606ca51c55a48cefe562d7383e1",
+        "local_validation": "conversion CT2 4.7.1 int8 vérifiée le 2026-11-30 : contains_model(), vocabulaire, tokenisation et phrase témoin traduite en anglais"
+      },
+      "archive_url": "https://object.pouta.csc.fi/OPUS-MT-models/pt-en/opus-2019-12-05.zip",
+      "archive_size": 281248910,
+      "etag_s3_md5": "2b4ec3c2557db116be2ee08cc82f28c2",
+      "visible": true,
+      "on_demand_download": true
+    }
+  ],
+  "uncertainties": [
+    "Le SHA-256 des archives Marian n'est pas publié en amont : seul l'ETag S3 est public ; le SHA-256 est calculé et figé lors de la première acquisition.",
+    "Les métadonnées Hugging Face et les dépôts amont divergent sur la licence : CC-BY-4.0 est retenu par prudence.",
+    "La conversion de chaque paire est vérifiée au moment du téléchargement différé, pas au moment de la distribution du livrable."
+  ]
+}
