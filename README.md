@@ -36,6 +36,10 @@ No Python installation, AI model or media binary is bundled. Setup downloads pub
 4. Open **Review / Preview** to inspect the results and play the control clips. VLC is optional; the system player is used as a fallback.
 5. Click **Create final video**.
 
+![Review / Preview window of AudioVideoSynchronizer](docs/images/review-preview.png)
+
+*Review / Preview: drift curve, measured residuals and control clips before final export.*
+
 The reference picture is copied without re-encoding by default, provided its codec is compatible with MP4. Input files are not overwritten.
 
 Final video subtitles default to **No subtitles**. Selectable subtitles may include the reference track, the aligned source track, or both (even for identical languages). Burned-in subtitles require video re-encoding and accept exactly one track; no selectable tracks are added in this mode. The choice is saved, and the original-language SRT files and analysis previews remain available regardless of export mode. Input subtitle reuse is a separate analysis option.
