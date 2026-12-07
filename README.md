@@ -4,6 +4,12 @@
 
 Replace the audio of a reference video with a synchronized audio track from another version of the same film. The application corrects timing offsets, progressive drift and supported internal cuts, then creates an MP4 with optional synchronized subtitles.
 
+## Why I built this
+
+I own two releases of the same film. The English edition looks great: sharp, high-resolution picture. The French edition is the one with the dub I actually want to watch, but its image lacks sharpness and its resolution is low.
+
+For a long time I had to choose between the picture I liked and the language I wanted. That is why I wrote AudioVideoSynchronizer. It keeps the high-resolution picture from the English release and the audio from the French edition, lines them up and produces a single video where the voices match the action. Any offset, gradual drift or small internal cut between the two versions is measured and corrected automatically.
+
 ## Overview
 
 ![Main window of AudioVideoSynchronizer](docs/images/main.png)
