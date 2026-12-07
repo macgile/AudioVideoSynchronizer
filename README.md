@@ -4,6 +4,12 @@
 
 Replace the audio of a reference video with a synchronized audio track from another version of the same film. The application corrects timing offsets, progressive drift and supported internal cuts, then creates an MP4 with optional synchronized subtitles.
 
+## Overview
+
+![Main window of AudioVideoSynchronizer](docs/images/main.png)
+
+*The main window: video selection, language options, analysis and export.*
+
 ## Features
 
 - Automatic audio and dialogue alignment, with optional manual language selection.
